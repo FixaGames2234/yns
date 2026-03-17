@@ -1,0 +1,22 @@
+[
+  {
+    "id": "a1",
+    "name": "Dust and Ink",
+    "text": "Complete your first solo run."
+  },
+  {
+    "id": "a2",
+    "name": "Torchbearer",
+    "text": "Win a multiplayer duel."
+  },
+  {
+    "id": "a3",
+    "name": "Chronicler",
+    "text": "Reach a 5-answer streak."
+  },
+  {
+    "id": "a4",
+    "name": "Professor's Approval",
+    "text": "Complete a Professor Mode exam simulation."
+  }
+]

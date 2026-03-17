@@ -1,0 +1,4138 @@
+[
+  {
+    "id": "q1",
+    "category": "Dates",
+    "difficulty": "Novice",
+    "prompt": "What major political change happened in 931 BCE after Solomon died?",
+    "options": [
+      "The Northern Kingdom of Israel broke away from Judah",
+      "Assyria destroyed Samaria",
+      "Babylon destroyed Jerusalem",
+      "Cyrus allowed the exiles to return"
+    ],
+    "answerIndex": 0,
+    "explanation": "In 931 BCE the united monarchy split, producing two sister kingdoms: Israel in the north and Judah in the south."
+  },
+  {
+    "id": "q2",
+    "category": "Dates",
+    "difficulty": "Novice",
+    "prompt": "In 722 BCE, what happened to the Northern Kingdom of Israel?",
+    "options": [
+      "It conquered Judah",
+      "It was destroyed by Assyria",
+      "It returned from exile",
+      "It built the Jerusalem temple"
+    ],
+    "answerIndex": 1,
+    "explanation": "In 722 BCE Assyria destroyed the Northern Kingdom and exiled many of its people."
+  },
+  {
+    "id": "q3",
+    "category": "Dates",
+    "difficulty": "Novice",
+    "prompt": "Which event does the course connect with 586 BCE?",
+    "options": [
+      "The rise of Saul",
+      "The destruction of Jerusalem by Babylon",
+      "The fall of Babylon to Persia",
+      "The split of the monarchy"
+    ],
+    "answerIndex": 1,
+    "explanation": "In 586 BCE Babylon under Nebuchadnezzar II destroyed Jerusalem and deported many Judeans."
+  },
+  {
+    "id": "q4",
+    "category": "Dates",
+    "difficulty": "Novice",
+    "prompt": "According to the review sheet, what happened in 539 BCE?",
+    "options": [
+      "Persia conquered Babylon",
+      "Assyria conquered Israel",
+      "Jerusalem was destroyed",
+      "Solomon died"
+    ],
+    "answerIndex": 0,
+    "explanation": "In 539 BCE Cyrus of Persia conquered Babylon, opening the way for return from exile."
+  },
+  {
+    "id": "q5",
+    "category": "Dates",
+    "difficulty": "Novice",
+    "prompt": "After Solomon's death, Israel and Judah existed as two independent sister kingdoms.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The review sheet identifies 931 BCE as the split into two independent kingdoms."
+  },
+  {
+    "id": "q6",
+    "category": "Dates",
+    "difficulty": "Novice",
+    "prompt": "The Assyrians destroyed Jerusalem in 586 BCE.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Jerusalem fell to the Babylonians in 586 BCE, not to Assyria."
+  },
+  {
+    "id": "q7",
+    "category": "Dates",
+    "difficulty": "Novice",
+    "prompt": "Cyrus the Great is associated with the end of Babylonian rule and the return from exile.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The review sheet connects Cyrus' conquest of Babylon with the permission to return and rebuild."
+  },
+  {
+    "id": "q8",
+    "category": "Dates",
+    "difficulty": "Scholar",
+    "prompt": "Which date-and-event pairing is correct according to the review sheet?",
+    "options": [
+      "722 BCE \u2014 Assyria destroys the Northern Kingdom",
+      "586 BCE \u2014 David becomes king",
+      "539 BCE \u2014 Solomon builds the temple",
+      "931 BCE \u2014 Babylon destroys Jerusalem"
+    ],
+    "answerIndex": 0,
+    "explanation": "722 BCE marks the Assyrian destruction of the Northern Kingdom."
+  },
+  {
+    "id": "q9",
+    "category": "Dates",
+    "difficulty": "Scholar",
+    "prompt": "Which ruler is tied to the destruction of Jerusalem in 586 BCE?",
+    "options": [
+      "Shalmaneser III",
+      "Sargon II",
+      "Nebuchadnezzar II",
+      "Cyrus the Great"
+    ],
+    "answerIndex": 2,
+    "explanation": "Nebuchadnezzar II led Babylon when Jerusalem was destroyed in 586 BCE."
+  },
+  {
+    "id": "q10",
+    "category": "Dates",
+    "difficulty": "Scholar",
+    "prompt": "Which ruler is tied to the conquest of Babylon in 539 BCE?",
+    "options": [
+      "David",
+      "Cyrus the Great",
+      "Ahaz",
+      "Jeroboam I"
+    ],
+    "answerIndex": 1,
+    "explanation": "Cyrus the Great of Persia conquered Babylon in 539 BCE."
+  },
+  {
+    "id": "q11",
+    "category": "Dates",
+    "difficulty": "Scholar",
+    "prompt": "Which of these events happened first in Israel\u2019s history?",
+    "options": [
+      "The split of the monarchy in 931 BCE",
+      "The Persian conquest of Babylon in 539 BCE",
+      "The fall of Jerusalem in 586 BCE",
+      "The fall of Israel in 722 BCE"
+    ],
+    "answerIndex": 0,
+    "explanation": "The split of the monarchy in 931 BCE is the earliest of those key dates."
+  },
+  {
+    "id": "q12",
+    "category": "Dates",
+    "difficulty": "Scholar",
+    "prompt": "According to the lectures, what came immediately after the united monarchy?",
+    "options": [
+      "The divided monarchy",
+      "The Persian period",
+      "The Roman period",
+      "The Maccabean revolt"
+    ],
+    "answerIndex": 0,
+    "explanation": "After the united monarchy came the divided monarchy, when Israel and Judah separated."
+  },
+  {
+    "id": "q13",
+    "category": "Dates",
+    "difficulty": "Novice",
+    "prompt": "722 BCE refers to the Persian conquest of Babylon.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "539 BCE refers to Persia's conquest of Babylon; 722 BCE is Assyria's destruction of Israel."
+  },
+  {
+    "id": "q14",
+    "category": "Dates",
+    "difficulty": "Scholar",
+    "prompt": "Which date would you connect with the beginning of the Babylonian exile of Judah?",
+    "options": [
+      "931 BCE",
+      "722 BCE",
+      "586 BCE",
+      "539 BCE"
+    ],
+    "answerIndex": 2,
+    "explanation": "The Babylonian exile is tied to Jerusalem's destruction in 586 BCE."
+  },
+  {
+    "id": "q15",
+    "category": "Dates",
+    "difficulty": "Scholar",
+    "prompt": "Which date is most directly associated with refugees fleeing from the north to Judah?",
+    "options": [
+      "931 BCE",
+      "722 BCE",
+      "586 BCE",
+      "539 BCE"
+    ],
+    "answerIndex": 1,
+    "explanation": "After Assyria destroyed Israel in 722 BCE, many fled south to Judah."
+  },
+  {
+    "id": "q16",
+    "category": "Dates",
+    "difficulty": "Novice",
+    "prompt": "In 539 BCE Persia replaced Babylon as the dominant empire over the Judean exiles.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The Persian conquest of Babylon in 539 BCE ended Babylonian imperial control."
+  },
+  {
+    "id": "q17",
+    "category": "Dates",
+    "difficulty": "Scholar",
+    "prompt": "If a question asks when Judah and Israel became two kingdoms, which date should you choose?",
+    "options": [
+      "931 BCE",
+      "722 BCE",
+      "586 BCE",
+      "539 BCE"
+    ],
+    "answerIndex": 0,
+    "explanation": "The review sheet uses 931 BCE for the split after Solomon's death."
+  },
+  {
+    "id": "q18",
+    "category": "Dates",
+    "difficulty": "Scholar",
+    "prompt": "If a question asks when Jerusalem was destroyed and the people were exiled to Babylonia, which date should you choose?",
+    "options": [
+      "931 BCE",
+      "722 BCE",
+      "586 BCE",
+      "539 BCE"
+    ],
+    "answerIndex": 2,
+    "explanation": "586 BCE is the destruction of Jerusalem and Babylonian exile."
+  },
+  {
+    "id": "q19",
+    "category": "Dates",
+    "difficulty": "Novice",
+    "prompt": "The return and rebuilding of the temple are associated with Cyrus after the Persian conquest of Babylon.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The review sheet links Cyrus' edict after 539 BCE with return and rebuilding."
+  },
+  {
+    "id": "q20",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "According to the lectures, what theological claim stands at the center of the book of Joshua?",
+    "options": [
+      "Israel won the land primarily through superior military tactics",
+      "God kept the covenant promise to give the land to Israel",
+      "Joshua replaced the law of Moses with royal law",
+      "Israel failed to enter the land"
+    ],
+    "answerIndex": 1,
+    "explanation": "Joshua stresses that God fulfilled the promise of land made to the ancestors."
+  },
+  {
+    "id": "q21",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "In the lectures, Joshua is placed within which larger biblical history?",
+    "options": [
+      "Priestly History",
+      "Deuteronomistic History",
+      "Chronicler's History",
+      "Wisdom Tradition"
+    ],
+    "answerIndex": 1,
+    "explanation": "The review sheet places Joshua within the Deuteronomistic History."
+  },
+  {
+    "id": "q22",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "Why do the lectures present Joshua as a \u201cnew Moses\u201d?",
+    "options": [
+      "Both were kings of Judah",
+      "Joshua repeats key Mosaic roles and actions",
+      "Both wrote the Psalms",
+      "Joshua opposes Moses' law"
+    ],
+    "answerIndex": 1,
+    "explanation": "Joshua is portrayed as a new Moses through repeated narrative parallels."
+  },
+  {
+    "id": "q23",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "Which event in Joshua most clearly parallels Israel's crossing of the Red Sea under Moses?",
+    "options": [
+      "The allotment of tribal land",
+      "The crossing of the Jordan",
+      "The battle with Ai",
+      "The covenant at Sinai"
+    ],
+    "answerIndex": 1,
+    "explanation": "Joshua 3\u20134 parallels Exodus 14\u201315 by portraying a miraculous crossing of waters."
+  },
+  {
+    "id": "q24",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What happens at Ai in Joshua 7, and why is it important for the theology of Joshua?",
+    "options": [
+      "Israel won an easy victory",
+      "Israel was defeated after Achan violated the ban",
+      "Joshua became king",
+      "The ark was lost to the Philistines"
+    ],
+    "answerIndex": 1,
+    "explanation": "Joshua 7 explains Israel's defeat at Ai as the result of covenant breach through Achan."
+  },
+  {
+    "id": "q25",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "According to Joshua 7, why could Israel not stand before its enemies at Ai?",
+    "options": [
+      "The Canaanites had iron chariots",
+      "Joshua ignored Samuel",
+      "Israel had transgressed the covenant",
+      "Moses had not appointed judges"
+    ],
+    "answerIndex": 2,
+    "explanation": "Joshua 7 says Israel sinned and transgressed the covenant by taking devoted things."
+  },
+  {
+    "id": "q26",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What does the book of Joshua present as the main cause of Israel's success in Canaan?",
+    "options": [
+      "A standing army",
+      "Faithfulness of Yahweh to his promise",
+      "Assyrian military aid",
+      "Israelite kingship"
+    ],
+    "answerIndex": 1,
+    "explanation": "The book makes God the primary actor who gives the land and victory."
+  },
+  {
+    "id": "q27",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "In the lectures, Joshua is described as what genre of text?",
+    "options": [
+      "A lament psalm",
+      "An ancient conquest account",
+      "A wisdom dialogue",
+      "An apocalypse"
+    ],
+    "answerIndex": 1,
+    "explanation": "The review sheet explicitly notes Joshua as an ancient conquest account."
+  },
+  {
+    "id": "q28",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What command in Joshua 1 links Joshua most clearly to Deuteronomy?",
+    "options": [
+      "Build a temple immediately",
+      "Meditate on the book of the law and obey it",
+      "Take a census of the tribes",
+      "Establish a monarchy"
+    ],
+    "answerIndex": 1,
+    "explanation": "Joshua 1 echoes Deuteronomy by commanding obedience to the Mosaic law."
+  },
+  {
+    "id": "q29",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What phrase best summarizes the end of Joshua according to Josh. 21:43\u201345?",
+    "options": [
+      "Not one promise failed",
+      "There was no king in Israel",
+      "Vanity of vanities",
+      "The day of Yahweh had come"
+    ],
+    "answerIndex": 0,
+    "explanation": "Josh. 21:43\u201345 celebrates the fulfillment of God's promises."
+  },
+  {
+    "id": "q30",
+    "category": "Joshua",
+    "difficulty": "Novice",
+    "prompt": "The lectures treat Joshua as a book showing God, not Israel, as the main actor in conquest.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture stresses that Joshua demonstrates God's faithfulness and action."
+  },
+  {
+    "id": "q31",
+    "category": "Joshua",
+    "difficulty": "Novice",
+    "prompt": "The defeat at Ai is presented as proof that military strength alone guarantees victory.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ai shows the opposite: covenant unfaithfulness leads to defeat."
+  },
+  {
+    "id": "q32",
+    "category": "Joshua",
+    "difficulty": "Novice",
+    "prompt": "Joshua's role in covenant renewal is another reason the lectures compare him to Moses.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "Joshua renews the covenant in ways that echo Mosaic instructions."
+  },
+  {
+    "id": "q33",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "Which passage pair from the review sheet would be most useful for studying conquest and covenant breach in Joshua?",
+    "options": [
+      "Josh 6\u20137",
+      "Jeremiah 7",
+      "Job 3",
+      "2 Samuel 7"
+    ],
+    "answerIndex": 0,
+    "explanation": "Josh 6\u20137 includes Jericho and the failure at Ai through Achan."
+  },
+  {
+    "id": "q34",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What issue is raised by the lectures when they discuss complete versus incomplete conquest?",
+    "options": [
+      "Whether David wrote Joshua",
+      "Whether Joshua's conquest should be read as fully total or only partially realized",
+      "Whether Joshua is part of the Ketuvim",
+      "Whether prophets replaced judges"
+    ],
+    "answerIndex": 1,
+    "explanation": "The course highlights the tension between complete and incomplete conquest pictures."
+  },
+  {
+    "id": "q35",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What does Joshua 7 suggest about the relationship between covenant obedience and military victory?",
+    "options": [
+      "They are unrelated",
+      "Victory depends on covenant faithfulness",
+      "Military victory replaces the covenant",
+      "Only kings can guarantee victory"
+    ],
+    "answerIndex": 1,
+    "explanation": "At Ai defeat follows covenant violation; restored obedience leads to success."
+  },
+  {
+    "id": "q36",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "Which statement best reflects the lectures on Joshua and archaeology?",
+    "options": [
+      "Archaeology simply repeats every biblical detail",
+      "Archaeology raises questions about how conquest and settlement occurred",
+      "Archaeology proves Joshua was written in Persian times only",
+      "Archaeology is never relevant to Joshua"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture includes 'the conquest and archaeology' as a major issue for interpretation."
+  },
+  {
+    "id": "q37",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "In the lectures, why does Joshua's allotment of land matter theologically?",
+    "options": [
+      "It proves wisdom literature is historical",
+      "It shows God fulfilled the promise of land to the tribes",
+      "It marks the start of monarchy",
+      "It abolishes covenant law"
+    ],
+    "answerIndex": 1,
+    "explanation": "Allotment demonstrates the fulfillment of divine promises to Israel's tribes."
+  },
+  {
+    "id": "q38",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What is one major ethical issue the Joshua lecture raises?",
+    "options": [
+      "How to count kings",
+      "The ethics of war in the Bible",
+      "How to classify proverbs",
+      "Whether laments belong in the Psalter"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture explicitly lists 'Ethics of War in the Bible'."
+  },
+  {
+    "id": "q39",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "Which leader is most directly described as removing his sandals in God's presence, echoing Moses at the bush?",
+    "options": [
+      "Samuel",
+      "Joshua",
+      "Saul",
+      "Jeroboam"
+    ],
+    "answerIndex": 1,
+    "explanation": "Joshua 5 echoes Moses by having Joshua remove his shoes in God's presence."
+  },
+  {
+    "id": "q40",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What recurring cycle structures the book of Judges?",
+    "options": [
+      "Conquest, monarchy, exile, return",
+      "Sin, oppression, cry for help, deliverance",
+      "Prophecy, lament, wisdom, kingship",
+      "Temple, exile, restoration, apocalypse"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lectures describe a repeated cycle in Judges of sin, oppression, appeal, and deliverance."
+  },
+  {
+    "id": "q41",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "Which refrain frames Judges 17\u201321 and highlights Israel\u2019s disorder?",
+    "options": [
+      "The LORD is one",
+      "There was no king in Israel; everyone did what was right in his own eyes",
+      "Comfort, comfort my people",
+      "The fear of the LORD is the beginning of wisdom"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture notes that this refrain frames the final chapters of Judges."
+  },
+  {
+    "id": "q42",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "Why do the lectures describe kingship in Judges as ambiguous rather than simply good or bad?",
+    "options": [
+      "Because kingship is never mentioned",
+      "Because some passages suggest monarchy could solve chaos while others warn against self-seeking kings",
+      "Because all kings in Judges are faithful",
+      "Because Judges is actually a wisdom book"
+    ],
+    "answerIndex": 1,
+    "explanation": "Judges 17\u201321 makes monarchy attractive, but Judges 8\u20139 warns about it."
+  },
+  {
+    "id": "q43",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "Why is Abimelech's rule in Judges 9 treated negatively in the lectures?",
+    "options": [
+      "He refuses kingship",
+      "He kills his brothers and seeks power selfishly",
+      "He writes proverbs",
+      "He restores covenant faithfulness"
+    ],
+    "answerIndex": 1,
+    "explanation": "Abimelech murders his brothers and embodies illegitimate, self-serving kingship."
+  },
+  {
+    "id": "q44",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What does Gideon say in Judges 8:23?",
+    "options": [
+      "I will rule over you forever",
+      "The LORD will rule over you",
+      "Saul is the king",
+      "Build me a palace in Jerusalem"
+    ],
+    "answerIndex": 1,
+    "explanation": "Gideon refuses dynastic rule and says Yahweh should rule."
+  },
+  {
+    "id": "q45",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What is the main point of Jotham's parable in Judges 9?",
+    "options": [
+      "Wisdom belongs only to kings",
+      "Abimelech's kingship is illegitimate and dangerous",
+      "The temple should be moved north",
+      "Judges should become priests"
+    ],
+    "answerIndex": 1,
+    "explanation": "The bramble image warns against a destructive ruler like Abimelech."
+  },
+  {
+    "id": "q46",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "According to the lecture, what problem does Judges set up for the rise of monarchy?",
+    "options": [
+      "Too much centralized power",
+      "Ongoing chaos, tribal conflict, and foreign threat",
+      "An excess of prophets",
+      "The end of the covenant"
+    ],
+    "answerIndex": 1,
+    "explanation": "Judges depicts disorder and outside threats that make kingship seem attractive."
+  },
+  {
+    "id": "q47",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What is a 'judge' in the book of Judges?",
+    "options": [
+      "A temple musician",
+      "A courtroom official only",
+      "A leader raised to deliver Israel in crisis",
+      "A Davidic king"
+    ],
+    "answerIndex": 2,
+    "explanation": "The judges function as regional deliverers, military leaders, and restorers."
+  },
+  {
+    "id": "q48",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "How does Judges describe life in early Israel after the conquest?",
+    "options": [
+      "As peaceful imperial rule",
+      "As a period of competing tribes and repeated conflict",
+      "As a golden age of scribal schools",
+      "As direct Persian rule"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lectures describe Judges as conflict-ridden life in early Israel."
+  },
+  {
+    "id": "q49",
+    "category": "Judges",
+    "difficulty": "Novice",
+    "prompt": "The lectures present Yahweh's kingship as the ideal in Judges.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "Judges 5 and Judges 8:23 present Yahweh as the true king and warrior."
+  },
+  {
+    "id": "q50",
+    "category": "Judges",
+    "difficulty": "Novice",
+    "prompt": "According to the lectures, the final chapters of Judges make monarchy look entirely evil with no possible benefits.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The presentation is ambiguous: monarchy could address chaos, yet kingship is risky."
+  },
+  {
+    "id": "q51",
+    "category": "Judges",
+    "difficulty": "Novice",
+    "prompt": "The story of Abimelech is used to show the danger of selfish power-seeking kingship.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "Judges 9 is a warning narrative about illegitimate kingship."
+  },
+  {
+    "id": "q52",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "Which book follows Joshua in the grand narrative plan described in the monarchy lecture?",
+    "options": [
+      "Psalms",
+      "Judges",
+      "Isaiah",
+      "Ecclesiastes"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture's grand narrative moves from conquest in Joshua to disorder in Judges."
+  },
+  {
+    "id": "q53",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "Which chapter group in Judges is especially important for the theme 'there was no king in Israel'?",
+    "options": [
+      "Judges 1\u20134",
+      "Judges 5\u20137",
+      "Judges 17\u201321",
+      "Judges 2 only"
+    ],
+    "answerIndex": 2,
+    "explanation": "The refrain repeatedly frames Judges 17\u201321."
+  },
+  {
+    "id": "q54",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What does the book of Judges imply about what happens after many judges die?",
+    "options": [
+      "Society steadily improves",
+      "Society returns to chaos and unfaithfulness",
+      "The monarchy begins immediately",
+      "The temple is built"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lectures stress the lack of continuity after each judge."
+  },
+  {
+    "id": "q55",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What is one reason the people in Samuel think a king is needed, according to the Judges background?",
+    "options": [
+      "To produce more proverbs",
+      "To solve foreign threats and internal disorder",
+      "To abolish sacrifice",
+      "To replace Moses"
+    ],
+    "answerIndex": 1,
+    "explanation": "Judges presents failures of leadership and foreign threats that make kingship attractive."
+  },
+  {
+    "id": "q56",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "Which judge's refusal of kingship is contrasted with Abimelech's violent seizure of power?",
+    "options": [
+      "Ehud's",
+      "Gideon's",
+      "Samson's",
+      "Deborah's"
+    ],
+    "answerIndex": 1,
+    "explanation": "Gideon refuses to rule, while Abimelech violently pursues kingship."
+  },
+  {
+    "id": "q57",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What does the refrain 'everyone did what was right in his own eyes' mainly communicate?",
+    "options": [
+      "Israel had reached moral maturity",
+      "There was social and moral disorder without central leadership",
+      "Every tribe obeyed the law perfectly",
+      "The prophets had established monotheism"
+    ],
+    "answerIndex": 1,
+    "explanation": "The refrain highlights disorder, not healthy freedom."
+  },
+  {
+    "id": "q58",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "Which image in Jotham's parable best represents Abimelech?",
+    "options": [
+      "The olive tree",
+      "The fig tree",
+      "The vine",
+      "The bramble"
+    ],
+    "answerIndex": 3,
+    "explanation": "The bramble is the destructive, illegitimate ruler image in Judges 9."
+  },
+  {
+    "id": "q59",
+    "category": "Judges",
+    "difficulty": "Novice",
+    "prompt": "One function of Judges in the lectures is to set the stage for the monarchy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The monarchy lecture says Judges prepares the reader for the pressures leading to kingship."
+  },
+  {
+    "id": "q60",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "According to 1 Samuel 8, why do Israel\u2019s elders ask Samuel for a king?",
+    "options": [
+      "To create wisdom schools",
+      "To have a ruler like the nations and someone to fight their battles",
+      "To replace the ark",
+      "To abolish tribal identity"
+    ],
+    "answerIndex": 1,
+    "explanation": "The people ask for a king like other nations who can govern and fight."
+  },
+  {
+    "id": "q61",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "How does Samuel initially respond to Israel\u2019s request for a king?",
+    "options": [
+      "He praises it as ideal covenant faithfulness",
+      "He sees it as a rejection of Yahweh's kingship",
+      "He anoints David immediately",
+      "He sends them to Babylon"
+    ],
+    "answerIndex": 1,
+    "explanation": "1 Samuel 8 presents the request as rejection of Yahweh as king."
+  },
+  {
+    "id": "q62",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "Which biblical passage lists what a king will \u201ctake\u201d from the people?",
+    "options": [
+      "Joshua 24",
+      "1 Samuel 8",
+      "Psalm 89",
+      "Job 28"
+    ],
+    "answerIndex": 1,
+    "explanation": "1 Samuel 8:9\u201318 warns about the exploitative ways of the king."
+  },
+  {
+    "id": "q63",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "According to the lectures, what practical pressures helped give rise to monarchy in Israel?",
+    "options": [
+      "Only theological disagreement",
+      "Foreign threats, political vacuum, and agricultural challenges",
+      "The need for more psalms",
+      "Persian taxes"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture lists empire collapse, foreign threats, and agricultural problems."
+  },
+  {
+    "id": "q64",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "Which foreign enemy is especially associated with the pressures that push Israel toward kingship in Samuel?",
+    "options": [
+      "Philistines",
+      "Persians",
+      "Romans",
+      "Greeks"
+    ],
+    "answerIndex": 0,
+    "explanation": "The early monarchy narratives emphasize Philistine pressure."
+  },
+  {
+    "id": "q65",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "How is Saul initially portrayed in 1 Samuel 9\u201311?",
+    "options": [
+      "As a false prophet and weakling",
+      "As God's anointed who looks kingly and wins victories",
+      "As the destroyer of Jerusalem",
+      "As a wisdom teacher"
+    ],
+    "answerIndex": 1,
+    "explanation": "Saul initially receives a notably positive presentation."
+  },
+  {
+    "id": "q66",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What makes the biblical portrayal of Saul complex in the lectures?",
+    "options": [
+      "He is only praised",
+      "He is only condemned",
+      "He is introduced positively but later judged negatively",
+      "He never appears in Samuel"
+    ],
+    "answerIndex": 2,
+    "explanation": "The lectures stress an initially positive but ultimately negative portrayal."
+  },
+  {
+    "id": "q67",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What phrase in 1 Samuel 12 shows the people later admit wrongdoing in asking for a king?",
+    "options": [
+      "We have seen the king in his beauty",
+      "We have added to all our sins the evil of demanding a king",
+      "How lovely are your tents, O Jacob",
+      "The fear of the LORD is wisdom"
+    ],
+    "answerIndex": 1,
+    "explanation": "1 Sam. 12:19 confesses that demanding a king was sinful."
+  },
+  {
+    "id": "q68",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "How does Deuteronomy 17 relate to the monarchy in the lectures?",
+    "options": [
+      "It abolishes kingship entirely",
+      "It presents the law of the king and limits royal power under Torah",
+      "It proves David wrote Deuteronomy",
+      "It requires kings to become priests"
+    ],
+    "answerIndex": 1,
+    "explanation": "The law of the king shows the king remains subject to God's law."
+  },
+  {
+    "id": "q69",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What problem is monarchy supposed to solve according to the lectures on Judges and Samuel?",
+    "options": [
+      "Lack of wisdom poems",
+      "Leadership failure, foreign threat, and social chaos",
+      "Too many prophets in Jerusalem",
+      "The fall of Babylon"
+    ],
+    "answerIndex": 1,
+    "explanation": "The monarchy is presented as a response to disorder and danger."
+  },
+  {
+    "id": "q70",
+    "category": "Monarchy",
+    "difficulty": "Novice",
+    "prompt": "In the lectures, the rise of kingship is described as ambiguous rather than simply good or bad.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The course repeatedly says to 'think ambiguous' about kingship."
+  },
+  {
+    "id": "q71",
+    "category": "Monarchy",
+    "difficulty": "Novice",
+    "prompt": "Samuel presents the request for a king as an act of covenant obedience.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Samuel presents it as a rejection of Yahweh's kingship."
+  },
+  {
+    "id": "q72",
+    "category": "Monarchy",
+    "difficulty": "Novice",
+    "prompt": "Saul is called the LORD's anointed in his initial presentation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture notes Saul's positive early portrayal include anointing."
+  },
+  {
+    "id": "q73",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What is one major drawback of monarchy in 1 Samuel 8?",
+    "options": [
+      "The king will not lead battles",
+      "The king will take sons, daughters, land, and labor",
+      "The king must live in a tent",
+      "The king cannot collect counsel"
+    ],
+    "answerIndex": 1,
+    "explanation": "Samuel warns that kingship becomes extractive and oppressive."
+  },
+  {
+    "id": "q74",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture say about centralized government as one argument for monarchy?",
+    "options": [
+      "It can address logistical challenges better than tribal decentralization",
+      "It eliminates covenant obligations",
+      "It removes the need for military defense",
+      "It is condemned in every biblical text"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture notes the assumption that centralized government handles national problems better."
+  },
+  {
+    "id": "q75",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "Why are the patriarchal stories important in the rise-of-kingship lecture?",
+    "options": [
+      "They create a common heritage that supports national unity",
+      "They replace prophecy with wisdom",
+      "They prove Joshua wrote Kings",
+      "They show the exile has ended"
+    ],
+    "answerIndex": 0,
+    "explanation": "Shared ancestry through Abraham and Jacob supports tribal unity."
+  },
+  {
+    "id": "q76",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What does Judges 19\u201321 contribute to the monarchy discussion?",
+    "options": [
+      "It presents temple liturgy",
+      "It shows the depth of chaos in the period without a king",
+      "It introduces Cyrus",
+      "It defends Persian rule"
+    ],
+    "answerIndex": 1,
+    "explanation": "The horrific violence of Judges 19\u201321 intensifies the sense of crisis."
+  },
+  {
+    "id": "q77",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "Who is the prophet most closely associated with the institution of kingship in 1 Samuel 8\u201312?",
+    "options": [
+      "Isaiah",
+      "Samuel",
+      "Jeremiah",
+      "Nathan"
+    ],
+    "answerIndex": 1,
+    "explanation": "Samuel mediates the request for a king and the warnings about monarchy."
+  },
+  {
+    "id": "q78",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "Which statement best reflects the lecture on 'the ways of a king'?",
+    "options": [
+      "The king exists only to bless the people",
+      "The king's rule can become coercive and exploitative",
+      "The king is above all law",
+      "The king is identical with Yahweh"
+    ],
+    "answerIndex": 1,
+    "explanation": "The 'take' list in 1 Samuel 8 warns of coercive royal power."
+  },
+  {
+    "id": "q79",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What is the significance of Saul being chosen by lot in public after private anointing?",
+    "options": [
+      "It reinforces multiple strands that legitimate his kingship",
+      "It proves monarchy is abolished",
+      "It denies that God chose him",
+      "It replaces prophecy with divination"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture notes several scenes that together legitimate Saul's kingship."
+  },
+  {
+    "id": "q80",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "According to the lecture, where does the biblical text connect kingship to idolatry?",
+    "options": [
+      "1 Samuel 8:8",
+      "Joshua 1:8",
+      "Psalm 89:4",
+      "Job 3:1"
+    ],
+    "answerIndex": 0,
+    "explanation": "1 Samuel 8:8 links rejecting Yahweh with serving other gods."
+  },
+  {
+    "id": "q81",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "What is the central promise of 2 Samuel 7?",
+    "options": [
+      "David will become a priest",
+      "David's descendants will rule forever",
+      "Jerusalem will be destroyed immediately",
+      "The covenant with Abraham is canceled"
+    ],
+    "answerIndex": 1,
+    "explanation": "2 Samuel 7 promises an enduring Davidic dynasty."
+  },
+  {
+    "id": "q82",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "In 2 Samuel 7, what does God promise to 'make' for David?",
+    "options": [
+      "A law code",
+      "A house, meaning a dynasty",
+      "A prophetic book",
+      "A foreign alliance"
+    ],
+    "answerIndex": 1,
+    "explanation": "In the passage, 'house' means a royal dynasty, not just a building."
+  },
+  {
+    "id": "q83",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "What is the relationship language used between Yahweh and the Davidic king in 2 Samuel 7:14?",
+    "options": [
+      "Master and slave",
+      "Judge and defendant",
+      "Father and son",
+      "Priest and sacrifice"
+    ],
+    "answerIndex": 2,
+    "explanation": "The king is described in familial father-son language, though not as divine."
+  },
+  {
+    "id": "q84",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "How does Psalm 89 support the Davidic Covenant in the lectures?",
+    "options": [
+      "By denying David had descendants",
+      "By portraying Yahweh's heavenly kingship parallel to David's earthly kingship",
+      "By presenting wisdom sayings",
+      "By rejecting Zion"
+    ],
+    "answerIndex": 1,
+    "explanation": "Psalm 89 amplifies the royal covenant and David's favored status."
+  },
+  {
+    "id": "q85",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "What doctrine grew from the Davidic Covenant regarding Jerusalem?",
+    "options": [
+      "The invisibility of Zion",
+      "The inviolability of Zion",
+      "The abolition of temple worship",
+      "The supremacy of Samaria"
+    ],
+    "answerIndex": 1,
+    "explanation": "The covenant encouraged belief that Zion was specially protected."
+  },
+  {
+    "id": "q86",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "Why was the Assyrian failure to conquer Jerusalem in 701 BCE important for Zion theology?",
+    "options": [
+      "It was seen as confirming God's protection of Zion",
+      "It proved Saul was still king",
+      "It ended prophecy",
+      "It replaced the Davidic line"
+    ],
+    "answerIndex": 0,
+    "explanation": "The deliverance from Assyria reinforced expectations that Zion was inviolable."
+  },
+  {
+    "id": "q87",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "How did the destruction of Jerusalem in 586 BCE affect the Davidic promise in the lectures?",
+    "options": [
+      "It erased the covenant forever",
+      "It redirected hope toward a future Davidic ruler or messiah",
+      "It proved the covenant was about Saul",
+      "It made the prophets irrelevant"
+    ],
+    "answerIndex": 1,
+    "explanation": "After 586, the covenant generated messianic hope for a future Davidic ruler."
+  },
+  {
+    "id": "q88",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "How do New Testament authors use the Davidic Covenant according to the lectures?",
+    "options": [
+      "They ignore it",
+      "They present Jesus as its fulfillment",
+      "They apply it to Assyria",
+      "They say Cyrus is David's son"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lectures mention Matthew's presentation of Jesus as son of David."
+  },
+  {
+    "id": "q89",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "Which study passage from the review sheet is most important for the Davidic Covenant?",
+    "options": [
+      "Isaiah 10",
+      "2 Samuel 7",
+      "Job 28",
+      "Jeremiah 7"
+    ],
+    "answerIndex": 1,
+    "explanation": "2 Samuel 7 is the foundational covenant text with David."
+  },
+  {
+    "id": "q90",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "Which idea is NOT part of the covenant's future implications in the lectures?",
+    "options": [
+      "A Davidic descendant remains central to hope",
+      "Zion is God's chosen dwelling place",
+      "Davidic kingship points toward messianic expectation",
+      "The covenant abolishes Jerusalem's significance"
+    ],
+    "answerIndex": 3,
+    "explanation": "The lectures stress Jerusalem's significance rather than abolish it."
+  },
+  {
+    "id": "q91",
+    "category": "Davidic Covenant",
+    "difficulty": "Novice",
+    "prompt": "The lecture says the Davidic king is portrayed as divine in Israel.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The father-son language is familial and royal, not a claim that the king is divine."
+  },
+  {
+    "id": "q92",
+    "category": "Davidic Covenant",
+    "difficulty": "Novice",
+    "prompt": "Psalm 89 contributes to royal theology by connecting Davidic kingship with Yahweh's cosmic rule.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "Psalm 89 ties David's rule to Yahweh's power over chaos and creation."
+  },
+  {
+    "id": "q93",
+    "category": "Davidic Covenant",
+    "difficulty": "Novice",
+    "prompt": "In the lectures, the destruction of Jerusalem caused all Davidic hope to disappear.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "It intensified hope for a future anointed ruler."
+  },
+  {
+    "id": "q94",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "What does the word 'messiah' mean in the context of Davidic hope?",
+    "options": [
+      "Destroyed city",
+      "Anointed one",
+      "Temple singer",
+      "Exiled judge"
+    ],
+    "answerIndex": 1,
+    "explanation": "The future ruler expected after the fall is an anointed one, a messiah."
+  },
+  {
+    "id": "q95",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "According to the lectures, why did some scholars call the story of David's rise an 'apology'?",
+    "options": [
+      "It attempts to justify David's rise and defend him against rivals",
+      "It admits David was never king",
+      "It denies covenant theology",
+      "It replaces David with Saul"
+    ],
+    "answerIndex": 0,
+    "explanation": "The review sheet explicitly notes 'the story of David's rise as apology.'"
+  },
+  {
+    "id": "q96",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "Which psalm is singled out in the lecture for portraying the king's prosperity as central to national well-being?",
+    "options": [
+      "Psalm 72",
+      "Psalm 1",
+      "Psalm 137",
+      "Psalm 150"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture notes Psalm 72 in discussing royal ideology and the covenant."
+  },
+  {
+    "id": "q97",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "What did Zion theology assume as long as the temple stood in Jerusalem?",
+    "options": [
+      "The city could not fall",
+      "The northern kingdom would return immediately",
+      "The prophets would stop speaking",
+      "Wisdom literature would disappear"
+    ],
+    "answerIndex": 0,
+    "explanation": "One implication was that God would continue to protect Zion."
+  },
+  {
+    "id": "q98",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "Which sentence best reflects the lectures on the covenant after 586 BCE?",
+    "options": [
+      "The covenant became meaningless",
+      "The covenant fueled future royal expectation even after the dynasty fell",
+      "The covenant shifted entirely to Assyria",
+      "The covenant only concerned temple architecture"
+    ],
+    "answerIndex": 1,
+    "explanation": "The destruction redirected the covenant toward future hope rather than nullifying it."
+  },
+  {
+    "id": "q99",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "Who delivers God's message to David in 2 Samuel 7?",
+    "options": [
+      "Samuel",
+      "Nathan",
+      "Isaiah",
+      "Jeremiah"
+    ],
+    "answerIndex": 1,
+    "explanation": "Nathan is the prophet who announces the covenant to David."
+  },
+  {
+    "id": "q100",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "What is one major reason the Davidic Covenant matters for the course's larger biblical story?",
+    "options": [
+      "It links monarchy, Zion, and later messianic expectation",
+      "It eliminates the law",
+      "It proves there were no prophets",
+      "It turns Joshua into wisdom literature"
+    ],
+    "answerIndex": 0,
+    "explanation": "The covenant becomes central for monarchy, Jerusalem, and later hope."
+  },
+  {
+    "id": "q101",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "In the lectures, how is a prophet basically defined?",
+    "options": [
+      "A king who writes psalms",
+      "A human intermediary between God and society",
+      "A temple tax collector",
+      "A court jester"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture defines prophets as human intermediaries between God and society."
+  },
+  {
+    "id": "q102",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "According to the lectures, how is a prophetic book different from the prophet whose name it bears?",
+    "options": [
+      "There is no difference",
+      "A prophetic book is a later literary collection centered on a prophet",
+      "Prophets only lived in Persia",
+      "Books came before prophets"
+    ],
+    "answerIndex": 1,
+    "explanation": "The course stresses that the books are literary works not identical with the historical prophet."
+  },
+  {
+    "id": "q103",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Which three kinds of material commonly appear inside prophetic books?",
+    "options": [
+      "Genealogies, proverbs, and psalms",
+      "Biographical material, autobiographical material, and oracles",
+      "Only legal codes",
+      "Only sermons by kings"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture lists these three broad kinds of material."
+  },
+  {
+    "id": "q104",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Why do the lectures warn you not to read prophetic books as if they were strictly chronological?",
+    "options": [
+      "They were written in Greek",
+      "Their materials are arranged in many ways and not always chronologically",
+      "They have no historical references",
+      "They omit all speeches"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture warns not to expect straightforward chronology from these books."
+  },
+  {
+    "id": "q105",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What practice does Deuteronomy 18:10\u201322 condemn that the review sheet tells you to study?",
+    "options": [
+      "Circumcision",
+      "Divination",
+      "Passover",
+      "Kingship"
+    ],
+    "answerIndex": 1,
+    "explanation": "The prophecy section emphasizes divination and Deuteronomy 18."
+  },
+  {
+    "id": "q106",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What does the phrase \u201ccovenant lawsuit\u201d mean in prophetic literature?",
+    "options": [
+      "A foreign treaty between empires",
+      "A prophetic accusation that the people broke covenant obligations",
+      "A legal case heard by Samuel",
+      "A wisdom proverb"
+    ],
+    "answerIndex": 1,
+    "explanation": "The prophets often speak as if bringing God's lawsuit against covenant breakers."
+  },
+  {
+    "id": "q107",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Which major theme of prophecy is especially connected to Amos in the lectures?",
+    "options": [
+      "Temple architecture",
+      "Social justice and ethical failure",
+      "Royal coronations only",
+      "Court wisdom"
+    ],
+    "answerIndex": 1,
+    "explanation": "Amos is highlighted for social critique and injustice."
+  },
+  {
+    "id": "q108",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Which major theme of prophecy is especially connected to Hosea in the lectures?",
+    "options": [
+      "Maritime law",
+      "Israel's covenant unfaithfulness portrayed through marriage imagery",
+      "The law of the king",
+      "Parallelism"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hosea dramatizes covenant unfaithfulness through marriage symbolism."
+  },
+  {
+    "id": "q109",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What is one major theological development associated with the prophets in the lecture?",
+    "options": [
+      "A move from monolatry toward monotheism",
+      "The rejection of Yahweh",
+      "The creation of the monarchy",
+      "The abolition of covenant"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture says the prophets helped lead Israel toward monotheism."
+  },
+  {
+    "id": "q110",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Which statement best reflects the prophets' view of empire?",
+    "options": [
+      "Empires are independent of Yahweh",
+      "World empires become instruments within Yahweh's plan and judgment",
+      "Empires do not matter theologically",
+      "Only Israel has any role in history"
+    ],
+    "answerIndex": 1,
+    "explanation": "Isaiah and Jeremiah interpret Assyria and Babylon as tools in God's purposes."
+  },
+  {
+    "id": "q111",
+    "category": "Prophecy",
+    "difficulty": "Novice",
+    "prompt": "The lectures say prophetic books have exact analogues in the ancient Near East.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Prophetic oracles exist in the ANE, but not books combining them with life material in the same way."
+  },
+  {
+    "id": "q112",
+    "category": "Prophecy",
+    "difficulty": "Novice",
+    "prompt": "Prophetic books often include later collection and editorial activity beyond the prophet's own lifetime.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture describes collection, arrangement, and updating of oracles."
+  },
+  {
+    "id": "q113",
+    "category": "Prophecy",
+    "difficulty": "Novice",
+    "prompt": "The lectures present divine exclusivity as one of the main prophetic themes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "Divine exclusivity is listed among the five main themes."
+  },
+  {
+    "id": "q114",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Which of the following is NOT one of the five main themes listed for the literary prophets?",
+    "options": [
+      "Divine exclusivity",
+      "Social justice and ethical failings",
+      "Parallelism in poetry only",
+      "Rewards and punishment"
+    ],
+    "answerIndex": 2,
+    "explanation": "Parallelism belongs to Psalms lecture material, not the five central prophetic themes list."
+  },
+  {
+    "id": "q115",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What does 'the Day of Yahweh' refer to in the prophetic themes?",
+    "options": [
+      "A regular Sabbath observance",
+      "A future reckoning that may be terrible or wonderful",
+      "The day David became king",
+      "The day Job suffered"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture defines it as a future divine reckoning."
+  },
+  {
+    "id": "q116",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Why do the lectures say empire created a theological problem for Israel and Judah?",
+    "options": [
+      "Because prophecy ended",
+      "Because foreign powers seemed dominant even though Yahweh was Israel's God",
+      "Because kingship disappeared immediately",
+      "Because wisdom literature replaced law"
+    ],
+    "answerIndex": 1,
+    "explanation": "The dominance of Assyria and Babylon forced reflection on Yahweh's power and purpose."
+  },
+  {
+    "id": "q117",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Which historical periods are identified for the activity of the literary prophets?",
+    "options": [
+      "Assyrian, Babylonian, and Persian domination",
+      "Greek, Roman, and Byzantine periods",
+      "Patriarchal, monarchic, and modern periods",
+      "Exodus, Judges, and Psalms periods"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lectures divide literary prophecy into Assyrian, Babylonian, and Persian contexts."
+  },
+  {
+    "id": "q118",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "How are prophetic books said to emerge in the lectures?",
+    "options": [
+      "Only by royal decree",
+      "Through delivered oracles, later collection, and editorial shaping around the prophet",
+      "By anonymous scribes with no prophet involved",
+      "By translating wisdom sayings"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture gives a hypothetical process of collecting and arranging oracles."
+  },
+  {
+    "id": "q119",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Which book is specifically cited as evidence that a prophet's words could be written on a scroll?",
+    "options": [
+      "Jeremiah 36",
+      "Job 28",
+      "Psalm 89",
+      "Joshua 7"
+    ],
+    "answerIndex": 0,
+    "explanation": "Jeremiah 36 is used as evidence for writing prophetic words."
+  },
+  {
+    "id": "q120",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What is one difference between prophecy and wisdom emphasized in the lectures?",
+    "options": [
+      "Prophecy is portrayed as revealed speech from God, while wisdom often appeals to experience and observation",
+      "Wisdom never mentions God",
+      "Prophecy has no ethical concern",
+      "Wisdom only concerns Israelite history"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lectures contrast revealed prophetic speech with experiential wisdom."
+  },
+  {
+    "id": "q121",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "How many principal parts does the book of Isaiah have according to the lectures?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "answerIndex": 2,
+    "explanation": "The lectures follow the major scholarly division into First, Second, and Third Isaiah."
+  },
+  {
+    "id": "q122",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "What chapters are commonly called First Isaiah?",
+    "options": [
+      "Isaiah 1\u201339",
+      "Isaiah 40\u201355",
+      "Isaiah 56\u201366",
+      "Isaiah 66 only"
+    ],
+    "answerIndex": 0,
+    "explanation": "First Isaiah covers chapters 1\u201339."
+  },
+  {
+    "id": "q123",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "What chapters are commonly called Second Isaiah?",
+    "options": [
+      "Isaiah 1\u201312",
+      "Isaiah 40\u201355",
+      "Isaiah 56\u201366",
+      "Isaiah 23\u201339"
+    ],
+    "answerIndex": 1,
+    "explanation": "Second Isaiah is usually identified with chapters 40\u201355."
+  },
+  {
+    "id": "q124",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "Why do scholars date Second Isaiah to the Babylonian period?",
+    "options": [
+      "It mentions David's childhood",
+      "It refers to the fall of Jerusalem, Babylon's downfall, and Cyrus",
+      "It is written in Aramaic only",
+      "It quotes Job"
+    ],
+    "answerIndex": 1,
+    "explanation": "Those historical references point to the sixth-century Babylonian/Persian transition."
+  },
+  {
+    "id": "q125",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "Which foreign empire is called 'the rod of my anger' in Isaiah 10?",
+    "options": [
+      "Persia",
+      "Egypt",
+      "Assyria",
+      "Rome"
+    ],
+    "answerIndex": 2,
+    "explanation": "Isaiah 10 presents Assyria as the rod of God's anger."
+  },
+  {
+    "id": "q126",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "What genre does the lecture assign to Isaiah 10:5\u201319?",
+    "options": [
+      "Royal psalm",
+      "Woe oracle",
+      "Acrostic hymn",
+      "Wisdom dialogue"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture identifies it as a woe oracle transformed into judgment speech."
+  },
+  {
+    "id": "q127",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "What point does Isaiah 10 make about Assyria's power?",
+    "options": [
+      "Assyria acts entirely on its own and surpasses Yahweh",
+      "Assyria is an instrument of Yahweh and will also be judged for arrogance",
+      "Assyria is the new chosen people",
+      "Assyria never harms Judah"
+    ],
+    "answerIndex": 1,
+    "explanation": "Assyria serves God's purpose but is punished for pride."
+  },
+  {
+    "id": "q128",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "According to Isaiah 44\u201345, what ruler is called by name as God's instrument?",
+    "options": [
+      "Nebuchadnezzar",
+      "Cyrus",
+      "Ahaz",
+      "Saul"
+    ],
+    "answerIndex": 1,
+    "explanation": "Second Isaiah famously names Cyrus as God's chosen instrument."
+  },
+  {
+    "id": "q129",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "What major theme balances judgment throughout Isaiah according to the lecture?",
+    "options": [
+      "Only lament",
+      "Renewal and restoration",
+      "Temple destruction without hope",
+      "The abolition of Zion"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture says Isaiah balances judgment with future hope."
+  },
+  {
+    "id": "q130",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "What theological claim becomes especially strong in Isaiah 40\u201366?",
+    "options": [
+      "Polytheism",
+      "Monotheism: 'I am the LORD and there is no other'",
+      "The end of covenant",
+      "The rejection of prophecy"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture treats Isaiah 40\u201366 as a high point of biblical monotheism."
+  },
+  {
+    "id": "q131",
+    "category": "Isaiah",
+    "difficulty": "Novice",
+    "prompt": "The lectures say the whole book of Isaiah can be read as one prophet's speeches in strict chronological order.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "They stress that Isaiah is an anthology with complex development."
+  },
+  {
+    "id": "q132",
+    "category": "Isaiah",
+    "difficulty": "Novice",
+    "prompt": "The centrality of Zion/Jerusalem is one common theme that unites the different parts of Isaiah.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture lists Zion's centrality as a common theme across the book."
+  },
+  {
+    "id": "q133",
+    "category": "Isaiah",
+    "difficulty": "Novice",
+    "prompt": "Isaiah 39 helps prepare readers for the shift into Isaiah 40.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture says Isaiah 39 mentions Babylon and prepares for Isaiah 40."
+  },
+  {
+    "id": "q134",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "What is the standard pre-exilic prophetic pattern summarized in the lecture?",
+    "options": [
+      "Creation, flood, exodus",
+      "Covenant breach, warning of judgment, and hope beyond judgment",
+      "Kingship, exile, and apocalypse only",
+      "Wisdom, lament, and thanksgiving"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture summarizes a warning-judgment-hope pattern."
+  },
+  {
+    "id": "q135",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "What does First Isaiah chiefly try to do?",
+    "options": [
+      "Celebrate the end of exile",
+      "Warn the people of coming disaster so they might repent",
+      "Replace the law with kingship",
+      "Teach court etiquette"
+    ],
+    "answerIndex": 1,
+    "explanation": "First Isaiah warns the people with the hope of repentance."
+  },
+  {
+    "id": "q136",
+    "category": "Isaiah",
+    "difficulty": "Scholar",
+    "prompt": "What does Isaiah 10 imply about the king of Assyria's own intentions?",
+    "options": [
+      "He consciously serves Yahweh with humility",
+      "He seeks destruction and boasts in his own strength",
+      "He wants to restore Zion's temple",
+      "He writes lament psalms"
+    ],
+    "answerIndex": 1,
+    "explanation": "Assyria does not understand itself as God's tool and becomes arrogant."
+  },
+  {
+    "id": "q137",
+    "category": "Jeremiah",
+    "difficulty": "Scholar",
+    "prompt": "Why is Jeremiah called the 'weeping prophet' in the review sheet?",
+    "options": [
+      "Because he laughs at kings",
+      "Because he mourns Judah's sin and coming judgment",
+      "Because he writes only psalms of praise",
+      "Because he founded wisdom schools"
+    ],
+    "answerIndex": 1,
+    "explanation": "Jeremiah is associated with grief, lament, and sorrow over Judah's condition."
+  },
+  {
+    "id": "q138",
+    "category": "Jeremiah",
+    "difficulty": "Scholar",
+    "prompt": "What does Jeremiah 36 show about prophetic books?",
+    "options": [
+      "They were never written down",
+      "A prophet's words could be written on a scroll",
+      "Only kings could preserve prophecy",
+      "Jeremiah rejected writing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Jeremiah 36 is used to show prophetic words being written and preserved."
+  },
+  {
+    "id": "q139",
+    "category": "Jeremiah",
+    "difficulty": "Scholar",
+    "prompt": "What argument similar to Isaiah's does Jeremiah make about Babylon in the lecture?",
+    "options": [
+      "Babylon is outside Yahweh's control",
+      "Nebuchadnezzar is called Yahweh's servant and serves divine purposes",
+      "Babylon is identical with Judah",
+      "Babylon ends prophecy forever"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture says Jeremiah treats Babylon as an instrument in Yahweh's plan."
+  },
+  {
+    "id": "q140",
+    "category": "Jeremiah",
+    "difficulty": "Scholar",
+    "prompt": "Which study passage from the review sheet belongs to Jeremiah?",
+    "options": [
+      "Jeremiah 7",
+      "Jeremiah 36 only",
+      "Jeremiah 52 only",
+      "Jeremiah 1 only"
+    ],
+    "answerIndex": 0,
+    "explanation": "Jeremiah 7 is explicitly listed among the study passages."
+  },
+  {
+    "id": "q141",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "According to the lecture, which three books are the main wisdom books in the Ketuvim?",
+    "options": [
+      "Joshua, Judges, Samuel",
+      "Proverbs, Job, Ecclesiastes",
+      "Isaiah, Jeremiah, Ezekiel",
+      "Psalms, Exodus, Leviticus"
+    ],
+    "answerIndex": 1,
+    "explanation": "The wisdom lecture centers on Proverbs, Job, and Ecclesiastes."
+  },
+  {
+    "id": "q142",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "In the wisdom lecture, what does the Hebrew word hokmah mean?",
+    "options": [
+      "Temple sacrifice",
+      "The skill needed to live a productive life or live well",
+      "Dynastic kingship",
+      "Exile and return"
+    ],
+    "answerIndex": 1,
+    "explanation": "Hokmah is presented as practical skill for living well."
+  },
+  {
+    "id": "q143",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What is the foundation of wisdom according to the review sheet and lecture?",
+    "options": [
+      "Creation and experience",
+      "Kingship and temple ritual",
+      "Exile and monarchy",
+      "Prophecy and law only"
+    ],
+    "answerIndex": 0,
+    "explanation": "The review sheet says to think 'creation and experience' for the foundation of wisdom."
+  },
+  {
+    "id": "q144",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Why does the lecture describe wisdom literature as universal or international?",
+    "options": [
+      "It focuses only on Israel's kings",
+      "It shares themes with other ANE texts and is not rooted mainly in Israel's national history",
+      "It rejects God entirely",
+      "It was written in Persian"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture stresses ANE parallels and the lack of focus on Israel's historical story."
+  },
+  {
+    "id": "q145",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Which Ancient Near Eastern text is explicitly compared with Proverbs in the lecture?",
+    "options": [
+      "Epic of Gilgamesh",
+      "Instruction of Amenemope",
+      "Behistun Inscription",
+      "Siloam Inscription"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture compares Proverbs with Amenemope and Ahiqar."
+  },
+  {
+    "id": "q146",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "According to the lecture, what is the basic nature or purpose of a proverb?",
+    "options": [
+      "A direct prophecy from God",
+      "A short, practical saying expressing insight based on observation and experience",
+      "A historical record of kings",
+      "A legal code"
+    ],
+    "answerIndex": 1,
+    "explanation": "The review sheet asks about the purpose and nature of a proverb in this practical sense."
+  },
+  {
+    "id": "q147",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What social setting best fits 'family wisdom'?",
+    "options": [
+      "The battlefield",
+      "Parents instructing children in the household",
+      "The Persian court only",
+      "Temple sacrifice"
+    ],
+    "answerIndex": 1,
+    "explanation": "Family wisdom is described as parent-to-child practical instruction."
+  },
+  {
+    "id": "q148",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What social setting best fits 'court wisdom'?",
+    "options": [
+      "Domestic mealtime conversation only",
+      "Advice for acting before the king and in government",
+      "Nomadic travel stories",
+      "Prophetic lawsuits"
+    ],
+    "answerIndex": 1,
+    "explanation": "Court wisdom concerns bureaucratic and royal settings."
+  },
+  {
+    "id": "q149",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Which books are said to balance the worldview of Proverbs by probing life's harder questions?",
+    "options": [
+      "Joshua and Judges",
+      "Job and Ecclesiastes",
+      "Isaiah and Jeremiah",
+      "Samuel and Kings"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture says Job and Ecclesiastes balance the more straightforward outlook of Proverbs."
+  },
+  {
+    "id": "q150",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "How is wisdom linked to creation in Proverbs 3 and 8?",
+    "options": [
+      "Wisdom opposes creation",
+      "Wisdom is involved with God in founding and ordering the world",
+      "Creation makes wisdom unnecessary",
+      "Only kings possess wisdom"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture emphasizes wisdom's intimate connection to creation."
+  },
+  {
+    "id": "q151",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What does Proverbs 8 most famously personify?",
+    "options": [
+      "The temple",
+      "Woman Wisdom",
+      "Lady Zion",
+      "The monarchy"
+    ],
+    "answerIndex": 1,
+    "explanation": "The review sheet explicitly mentions the personification of Wisdom as woman wisdom."
+  },
+  {
+    "id": "q152",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What contrast does the review sheet ask you to know under the heading 'orthodox wisdom vs speculative wisdom'?",
+    "options": [
+      "Kingship vs prophecy",
+      "Traditional confidence in moral order versus questioning reflection found in Job and Ecclesiastes",
+      "North vs south kingdoms",
+      "Assyria vs Babylon"
+    ],
+    "answerIndex": 1,
+    "explanation": "Orthodox wisdom trusts the order of reward, while speculative wisdom probes its limits."
+  },
+  {
+    "id": "q153",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Why is Job important for the course's discussion of human wisdom?",
+    "options": [
+      "It shows wisdom always gives immediate reward",
+      "It questions easy explanations of suffering and the limits of human understanding",
+      "It supports Abimelech's kingship",
+      "It denies God's role in creation"
+    ],
+    "answerIndex": 1,
+    "explanation": "Job explores the inadequacy of simple wisdom formulas."
+  },
+  {
+    "id": "q154",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "How does Ecclesiastes contribute to the course's treatment of wisdom?",
+    "options": [
+      "It simply repeats Proverbs with no tension",
+      "It reflects skeptically on human toil and the limits of human wisdom",
+      "It focuses on conquest",
+      "It is a prophetic lawsuit"
+    ],
+    "answerIndex": 1,
+    "explanation": "Ecclesiastes raises hard questions about meaning, gain, and wisdom under the sun."
+  },
+  {
+    "id": "q155",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Who is 'the satan' in Job according to the course discussion?",
+    "options": [
+      "Always the later Christian devil in the same fully developed sense",
+      "A heavenly adversarial figure within the divine council scene",
+      "David's political rival",
+      "A Persian king"
+    ],
+    "answerIndex": 1,
+    "explanation": "The review sheet asks about 'the satan' in Job as part of the book's framework."
+  },
+  {
+    "id": "q156",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What does God's answer out of the whirlwind in Job emphasize?",
+    "options": [
+      "That Job now knows everything",
+      "The vastness of creation and the limits of human understanding",
+      "That reward and punishment are always obvious",
+      "That Job must become king"
+    ],
+    "answerIndex": 1,
+    "explanation": "The whirlwind speeches point Job to creation and the limits of his wisdom."
+  },
+  {
+    "id": "q157",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What is the structure of Job in broad terms?",
+    "options": [
+      "Only prose narrative",
+      "Prose frame around long poetic dialogues, followed by divine speeches",
+      "A sequence of royal psalms",
+      "An annalistic history"
+    ],
+    "answerIndex": 1,
+    "explanation": "The review sheet expects you to know Job's broad literary structure."
+  },
+  {
+    "id": "q158",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What is one reason wisdom literature is sometimes called the closest thing to 'secular' in ancient Israel?",
+    "options": [
+      "It ignores all gods",
+      "It is not rooted in Israel's historical story of exodus, covenant, and monarchy in the same way as other texts",
+      "It was written by Persians",
+      "It supports atheism"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture says wisdom is not centered on Israel's national historical experiences."
+  },
+  {
+    "id": "q159",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture say humans gain from wisdom?",
+    "options": [
+      "Automatic wealth in every case",
+      "Discernment about the world God created so they can live well",
+      "A throne in Jerusalem",
+      "Guaranteed exemption from suffering"
+    ],
+    "answerIndex": 1,
+    "explanation": "Wisdom is practical skill for navigating God's ordered world."
+  },
+  {
+    "id": "q160",
+    "category": "Wisdom",
+    "difficulty": "Novice",
+    "prompt": "According to the lecture, biblical wisdom has no connection with other ancient Near Eastern wisdom traditions.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture emphasizes strong ANE connections, though biblical wisdom remains monotheistic."
+  },
+  {
+    "id": "q161",
+    "category": "Wisdom",
+    "difficulty": "Novice",
+    "prompt": "The lecture says wisdom can appear outside Proverbs, Job, and Ecclesiastes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "Examples include Psalms and the Joseph story."
+  },
+  {
+    "id": "q162",
+    "category": "Wisdom",
+    "difficulty": "Novice",
+    "prompt": "Proverbs 1\u20139 should be understood as a story with significant characters such as Woman Wisdom.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "The review sheet explicitly mentions Proverbs 1\u20139 as a story and asks about its characters."
+  },
+  {
+    "id": "q163",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Which statement best describes practical wisdom in the lecture?",
+    "options": [
+      "It depends on magical revelation",
+      "It grows from observation of the natural world and repeated human experience",
+      "It belongs only to kings",
+      "It denies creation"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture repeatedly links practical wisdom to observation and experience."
+  },
+  {
+    "id": "q164",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What is one feature of ANE parallels such as Ahiqar and Amenemope?",
+    "options": [
+      "They show biblical wisdom shares practical insights with neighboring cultures",
+      "They prove Israel lacked monotheism",
+      "They eliminate the need to study Proverbs",
+      "They are New Testament texts"
+    ],
+    "answerIndex": 0,
+    "explanation": "These parallels show common wisdom traditions across cultures."
+  },
+  {
+    "id": "q165",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "In the Psalms lecture, what is meant by parallelism?",
+    "options": [
+      "The use of kings and prophets together",
+      "A poetic technique in which lines correspond, echo, or develop each other",
+      "The division of Israel and Judah",
+      "A type of conquest strategy"
+    ],
+    "answerIndex": 1,
+    "explanation": "Parallelism is a key feature of Hebrew poetry and the Psalms."
+  },
+  {
+    "id": "q166",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "In the Psalms lecture, what is form criticism trying to identify?",
+    "options": [
+      "Only the original Hebrew alphabet",
+      "The type, setting, and function of a psalm",
+      "The author\u2019s DNA",
+      "The date of Cyrus' conquest"
+    ],
+    "answerIndex": 1,
+    "explanation": "Form criticism studies genre and life-setting of individual psalms."
+  },
+  {
+    "id": "q167",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "What are lament psalms, according to the lecture?",
+    "options": [
+      "Songs celebrating military victory only",
+      "Psalms that cry out to God in distress and ask for help",
+      "Lists of royal decrees",
+      "Wisdom proverbs about money"
+    ],
+    "answerIndex": 1,
+    "explanation": "The review sheet specifically lists lament psalms as a topic."
+  },
+  {
+    "id": "q168",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "In the lecture, what does the \u201cdirection of the Psalms\u201d refer to?",
+    "options": [
+      "How books are shelved",
+      "The movement or shaping of the Psalter as a whole",
+      "Compass directions used by pilgrims",
+      "Military marching orders"
+    ],
+    "answerIndex": 1,
+    "explanation": "The lecture treats the Psalter as a shaped collection with movement and arrangement."
+  },
+  {
+    "id": "q169",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "What issue is raised by the topic \u201cDavid and the Psalms\u201d?",
+    "options": [
+      "Whether David wrote every psalm personally",
+      "How David is associated with many psalms and royal theology",
+      "Whether David conquered Babylon",
+      "Whether David was a judge"
+    ],
+    "answerIndex": 1,
+    "explanation": "The course treats David's relationship to the Psalms as an interpretive topic."
+  },
+  {
+    "id": "q170",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture mean by collections within the Psalter?",
+    "options": [
+      "Unrelated random texts only",
+      "Sub-groups and editorial arrangements within the book of Psalms",
+      "Foreign annals from Assyria",
+      "Proverb anthologies in Kings"
+    ],
+    "answerIndex": 1,
+    "explanation": "The review sheet points to collections within the Psalter as a study point."
+  },
+  {
+    "id": "q171",
+    "category": "Psalms",
+    "difficulty": "Novice",
+    "prompt": "A lament psalm usually includes complaint and appeal directed to God.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "Lament psalms characteristically cry out in suffering and seek divine help."
+  },
+  {
+    "id": "q172",
+    "category": "Psalms",
+    "difficulty": "Novice",
+    "prompt": "Parallelism is irrelevant to understanding Hebrew poetic style.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Parallelism is one of the core tools for reading the Psalms."
+  },
+  {
+    "id": "q173",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "Which one of the following is most likely a lament-psalm feature?",
+    "options": [
+      "Complaint, petition, and trust",
+      "A complete court transcript",
+      "Royal census data",
+      "A conquest itinerary"
+    ],
+    "answerIndex": 0,
+    "explanation": "Laments typically combine complaint, petition, and expressions of trust."
+  },
+  {
+    "id": "q174",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "Why do collections within the Psalter matter?",
+    "options": [
+      "They suggest editorial shaping rather than a random pile of poems",
+      "They prove all psalms are by Moses",
+      "They show the Psalms are prose narratives",
+      "They remove David from the Psalms"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture's attention to collections suggests the Psalter is intentionally organized."
+  },
+  {
+    "id": "q175",
+    "category": "Passages",
+    "difficulty": "Scholar",
+    "prompt": "Which study passage deals with forbidden divination and the test of a true prophet?",
+    "options": [
+      "Deuteronomy 18:10\u201322",
+      "Job 3",
+      "Jeremiah 7",
+      "2 Samuel 7"
+    ],
+    "answerIndex": 0,
+    "explanation": "The review sheet specifically ties Deuteronomy 18:10\u201322 to divination and prophecy."
+  },
+  {
+    "id": "q176",
+    "category": "Passages",
+    "difficulty": "Scholar",
+    "prompt": "Which study passage contains God\u2019s promise of an eternal Davidic dynasty?",
+    "options": [
+      "Joshua 6\u20137",
+      "2 Samuel 7",
+      "Isaiah 10",
+      "Job 28"
+    ],
+    "answerIndex": 1,
+    "explanation": "2 Samuel 7 is the covenant text promising an enduring Davidic house."
+  },
+  {
+    "id": "q177",
+    "category": "Passages",
+    "difficulty": "Scholar",
+    "prompt": "Which study passage presents Assyria as the rod of Yahweh\u2019s anger?",
+    "options": [
+      "Jeremiah 7",
+      "Isaiah 10",
+      "Job 3",
+      "Proverbs 8:22\u20139:1"
+    ],
+    "answerIndex": 1,
+    "explanation": "Isaiah 10 is the key passage for Assyria as God's instrument."
+  },
+  {
+    "id": "q178",
+    "category": "Passages",
+    "difficulty": "Scholar",
+    "prompt": "Which study passage is especially important for the figure of Woman Wisdom?",
+    "options": [
+      "Job 28",
+      "Proverbs 8:22\u20139:1",
+      "Joshua 6\u20137",
+      "Deuteronomy 18:10\u201322"
+    ],
+    "answerIndex": 1,
+    "explanation": "Proverbs 8:22\u20139:1 is the central Woman Wisdom text on the review sheet."
+  },
+  {
+    "id": "q179",
+    "category": "Passages",
+    "difficulty": "Scholar",
+    "prompt": "Which study passage opens with Job cursing the day of his birth?",
+    "options": [
+      "Job 3",
+      "Jeremiah 7",
+      "2 Samuel 7",
+      "Joshua 6"
+    ],
+    "answerIndex": 0,
+    "explanation": "Job 3 is Job's opening lament and curse of his birth day."
+  },
+  {
+    "id": "q180",
+    "category": "Passages",
+    "difficulty": "Scholar",
+    "prompt": "Which study passage famously asks, \u201cWhere shall wisdom be found?\u201d",
+    "options": [
+      "Job 28",
+      "Isaiah 10",
+      "Jeremiah 7",
+      "Psalm 89"
+    ],
+    "answerIndex": 0,
+    "explanation": "Job 28 centers on the search for wisdom and its source."
+  },
+  {
+    "id": "q181",
+    "category": "Passages",
+    "difficulty": "Scholar",
+    "prompt": "Which study passage would you use to discuss covenant violation in conquest and defeat at Ai?",
+    "options": [
+      "Joshua 6\u20137",
+      "Job 28",
+      "Jeremiah 7",
+      "Deuteronomy 18"
+    ],
+    "answerIndex": 0,
+    "explanation": "Joshua 6\u20137 combines Jericho and the Achan/Ai episode."
+  },
+  {
+    "id": "q182",
+    "category": "Passages",
+    "difficulty": "Scholar",
+    "prompt": "Which study passage belongs with the temple sermon and critique of false confidence?",
+    "options": [
+      "Jeremiah 7",
+      "Job 3",
+      "Isaiah 10",
+      "2 Samuel 7"
+    ],
+    "answerIndex": 0,
+    "explanation": "Jeremiah 7 is the famous temple sermon text."
+  },
+  {
+    "id": "q183",
+    "category": "Passages",
+    "difficulty": "Novice",
+    "prompt": "Proverbs 8:22\u20139:1 is a useful passage for discussing personified Wisdom.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "That is exactly why it appears on the review sheet."
+  },
+  {
+    "id": "q184",
+    "category": "Passages",
+    "difficulty": "Novice",
+    "prompt": "Isaiah 10 is a passage about Job's suffering speeches.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Isaiah 10 is about Assyria as Yahweh's instrument."
+  },
+  {
+    "id": "q185",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "According to Joshua 1, what quality is Joshua repeatedly commanded to have?",
+    "options": [
+      "Be strong and courageous",
+      "Be silent and passive",
+      "Be rich and famous",
+      "Be hidden and fearful"
+    ],
+    "answerIndex": 0,
+    "explanation": "Joshua 1 repeatedly exhorts Joshua to be strong and courageous in carrying out the commission."
+  },
+  {
+    "id": "q186",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What does Joshua 1 say no one will be able to do if Joshua obeys God's command?",
+    "options": [
+      "Stand against him",
+      "Build Jerusalem",
+      "Write Proverbs",
+      "End the exile"
+    ],
+    "answerIndex": 0,
+    "explanation": "Joshua 1 echoes Deuteronomy by saying no one will be able to stand against Joshua."
+  },
+  {
+    "id": "q187",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "Why does the lecture highlight Joshua 1 and Deuteronomy 31 together?",
+    "options": [
+      "Both stress Joshua's commission and the phrase 'be strong and courageous'",
+      "Both discuss the Babylonian exile",
+      "Both are lament psalms",
+      "Both reject Moses"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture pairs these texts to show the literary connection between Deuteronomy and Joshua."
+  },
+  {
+    "id": "q188",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What does Joshua's Passover in Joshua 5 contribute to the Moses parallel?",
+    "options": [
+      "It echoes Israel's foundational story under Moses",
+      "It creates kingship",
+      "It replaces covenant",
+      "It proves Joshua wrote Ecclesiastes"
+    ],
+    "answerIndex": 0,
+    "explanation": "Joshua 5 recalls Exodus by leading the people in Passover."
+  },
+  {
+    "id": "q189",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "Why is the Jordan crossing important in the Joshua lecture?",
+    "options": [
+      "It shows Joshua reenacting a Mosaic-style miracle",
+      "It introduces Davidic kingship",
+      "It condemns prophecy",
+      "It creates lament psalms"
+    ],
+    "answerIndex": 0,
+    "explanation": "The Jordan crossing is a major Joshua-Moses parallel."
+  },
+  {
+    "id": "q190",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What does Joshua's intercession after the defeat at Ai resemble most closely?",
+    "options": [
+      "Moses interceding after Israel's sin",
+      "David writing Psalm 23",
+      "Isaiah's temple vision",
+      "Job's friends speaking"
+    ],
+    "answerIndex": 0,
+    "explanation": "Joshua's prayer after Ai parallels Moses' intercession after Israel's rebellion."
+  },
+  {
+    "id": "q191",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "In the lecture, what larger promise is fulfilled by Israel's possession of the land?",
+    "options": [
+      "The promise to Abraham, Isaac, and Jacob",
+      "The promise to Cyrus",
+      "The Davidic Covenant",
+      "The temple sermon"
+    ],
+    "answerIndex": 0,
+    "explanation": "Joshua is framed as the fulfillment of the ancestral land promise."
+  },
+  {
+    "id": "q192",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture say about how Joshua understands history?",
+    "options": [
+      "History is the arena in which God keeps covenant promises",
+      "History is random and godless",
+      "History is controlled by Assyria alone",
+      "History is irrelevant to theology"
+    ],
+    "answerIndex": 0,
+    "explanation": "The conquest narrative is theological history, not merely a battle chronicle."
+  },
+  {
+    "id": "q193",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "Why does the lecture draw attention to the command to kill the Canaanites?",
+    "options": [
+      "To raise the ethical problem of war in the Bible",
+      "To celebrate later empires",
+      "To explain lament psalms",
+      "To discuss monotheism"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture explicitly includes ethics of war as a major issue."
+  },
+  {
+    "id": "q194",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "Which of the following theories of Israel's origins in Canaan is mentioned in the lecture?",
+    "options": [
+      "Conquest, immigration, peasant revolt, and gradual emergence",
+      "Only conquest and nothing else",
+      "Only monarchy theory",
+      "Only exile theory"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture surveys several major scholarly models of Israel's origins."
+  },
+  {
+    "id": "q195",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What does the gradual emergence or ruralization hypothesis suggest?",
+    "options": [
+      "Israelites emerged from Canaanite populations developing a distinct identity",
+      "Israel arrived only with Cyrus",
+      "Israel was founded by David",
+      "Israel was created by Job"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture lists a ruralization/gradual emergence hypothesis for Israel's origins."
+  },
+  {
+    "id": "q196",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What does the peasant revolt model suggest about Israel's origins?",
+    "options": [
+      "Discontented Canaanite peasants withdrew and joined a Yahweh-worshiping group",
+      "Israel came only from Assyria",
+      "Joshua was a Persian governor",
+      "The tribes came from Rome"
+    ],
+    "answerIndex": 0,
+    "explanation": "This is one of the models listed in the lecture."
+  },
+  {
+    "id": "q197",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What is the theological point of the Achan episode in Joshua 7?",
+    "options": [
+      "A single act of covenant violation affects the community's standing before God",
+      "Kingship solves every problem",
+      "The ark has no importance",
+      "Joshua is judged by Samuel"
+    ],
+    "answerIndex": 0,
+    "explanation": "The whole community suffers defeat because the covenant has been violated."
+  },
+  {
+    "id": "q198",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "Which phrase best describes the book's purpose in the lecture?",
+    "options": [
+      "To show God's faithfulness in giving the land and Israel's need to obey",
+      "To explain the Persian empire",
+      "To celebrate monarchy",
+      "To deny covenant"
+    ],
+    "answerIndex": 0,
+    "explanation": "Joshua combines divine faithfulness with the demand for obedience."
+  },
+  {
+    "id": "q199",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture mean by 'Joshua and Deuteronomy: connections'?",
+    "options": [
+      "Joshua continues Deuteronomic themes, language, and covenant logic",
+      "Joshua rejects Deuteronomy entirely",
+      "Joshua is written in Greek",
+      "Joshua is a psalm collection"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture repeatedly shows Joshua echoing Deuteronomy's language and theology."
+  },
+  {
+    "id": "q200",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "How does Joshua function within the Former Prophets according to the lecture?",
+    "options": [
+      "It begins a new section after the Torah and opens the Deuteronomistic story",
+      "It ends the Psalter",
+      "It starts wisdom literature",
+      "It introduces Persia"
+    ],
+    "answerIndex": 0,
+    "explanation": "Joshua marks the transition from Torah to Former Prophets."
+  },
+  {
+    "id": "q201",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What does 'rest on every side' in Joshua 21 contribute to the book's theology?",
+    "options": [
+      "It signals that God has completed what he promised",
+      "It marks the end of prophecy",
+      "It means exile has begun",
+      "It announces the monarchy"
+    ],
+    "answerIndex": 0,
+    "explanation": "Rest on every side underscores fulfillment of promise."
+  },
+  {
+    "id": "q202",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "Which study issue asks whether Joshua presents the conquest as total while Judges suggests otherwise?",
+    "options": [
+      "Complete versus incomplete conquest",
+      "Form criticism",
+      "Royal ideology",
+      "Monolatry versus monotheism"
+    ],
+    "answerIndex": 0,
+    "explanation": "That exact tension appears on the review sheet."
+  },
+  {
+    "id": "q203",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "Why does the lecture compare Joshua 8 with Deuteronomy 27?",
+    "options": [
+      "Joshua follows Mosaic prescriptions for covenant renewal",
+      "Joshua abolishes the law",
+      "Joshua becomes king",
+      "Joshua writes Job"
+    ],
+    "answerIndex": 0,
+    "explanation": "Joshua 8 is presented as following Deuteronomic covenant instructions."
+  },
+  {
+    "id": "q204",
+    "category": "Joshua",
+    "difficulty": "Scholar",
+    "prompt": "What role do the tribal allotments in Joshua 12\u201322 serve in the larger story?",
+    "options": [
+      "They portray the land promise being concretely distributed among Israel",
+      "They describe Babylonian exile",
+      "They establish a monarchy",
+      "They identify lament psalms"
+    ],
+    "answerIndex": 0,
+    "explanation": "The allotments make the promise tangible for the tribes."
+  },
+  {
+    "id": "q205",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "According to the lecture, what does Judges 5 portray Yahweh doing?",
+    "options": [
+      "Fighting from heaven for his people",
+      "Building Solomon's temple",
+      "Writing proverbs",
+      "Conquering Babylon"
+    ],
+    "answerIndex": 0,
+    "explanation": "Judges 5 presents Yahweh as a divine warrior."
+  },
+  {
+    "id": "q206",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What does the phrase 'the stars fought from heaven' in Judges 5 support in the lecture?",
+    "options": [
+      "The ideal that Yahweh is king and fights for Israel",
+      "The rise of Assyria",
+      "The building of the temple",
+      "The fall of Jerusalem"
+    ],
+    "answerIndex": 0,
+    "explanation": "It supports the theme of Yahweh as true king and warrior."
+  },
+  {
+    "id": "q207",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "Why is Judges 19 especially important in the monarchy lecture?",
+    "options": [
+      "It illustrates the horrific social chaos of the period",
+      "It introduces Cyrus",
+      "It contains Woman Wisdom",
+      "It narrates David's covenant"
+    ],
+    "answerIndex": 0,
+    "explanation": "Judges 19 is used as a striking sign of life without stable leadership."
+  },
+  {
+    "id": "q208",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "How do the last chapters of Judges make monarchy seem attractive?",
+    "options": [
+      "They portray chaos, internal discord, and outside threat",
+      "They celebrate temple festivals",
+      "They present stable royal order already",
+      "They show exile has ended"
+    ],
+    "answerIndex": 0,
+    "explanation": "The failures and violence of Judges 17\u201321 make centralized rule look tempting."
+  },
+  {
+    "id": "q209",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "Why does the lecture compare Judges 8\u20139 with Judges 17\u201321?",
+    "options": [
+      "Together they show the ambiguity of monarchy",
+      "They prove monarchy is purely divine",
+      "They are wisdom poems",
+      "They are both prophetic lawsuits"
+    ],
+    "answerIndex": 0,
+    "explanation": "The comparison captures why kingship appears both desirable and dangerous."
+  },
+  {
+    "id": "q210",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What does Abimelech's murder of his brothers show about his kingship?",
+    "options": [
+      "It begins in violence and self-interest",
+      "It fulfills the Davidic Covenant",
+      "It proves Yahweh's perfect choice",
+      "It restores covenant faithfulness"
+    ],
+    "answerIndex": 0,
+    "explanation": "Abimelech's rise is a warning about illegitimate kingship."
+  },
+  {
+    "id": "q211",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What kind of plant finally accepts kingship in Jotham's parable?",
+    "options": [
+      "The olive",
+      "The fig tree",
+      "The vine",
+      "The bramble"
+    ],
+    "answerIndex": 3,
+    "explanation": "The bramble is the destructive, illegitimate ruler image in Judges 9."
+  },
+  {
+    "id": "q212",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "Why do the productive trees in Jotham's parable refuse to reign?",
+    "options": [
+      "Because good trees do not abandon their proper fruitfulness for domination",
+      "Because they fear Cyrus",
+      "Because prophets forbid trees to rule",
+      "Because they are from Judah"
+    ],
+    "answerIndex": 0,
+    "explanation": "The refusals contrast useful service with grasping ambition."
+  },
+  {
+    "id": "q213",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture imply about the judges as long-term national solutions?",
+    "options": [
+      "They fail to provide lasting continuity",
+      "They establish a permanent dynasty",
+      "They end all sin",
+      "They create the temple"
+    ],
+    "answerIndex": 0,
+    "explanation": "The need for continuity helps explain why people later request a king."
+  },
+  {
+    "id": "q214",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "How does the refrain about there being no king function in Judges 17\u201321?",
+    "options": [
+      "It interprets the stories as evidence of social breakdown",
+      "It praises tribal independence",
+      "It celebrates lawlessness",
+      "It denies Yahweh's rule"
+    ],
+    "answerIndex": 0,
+    "explanation": "The refrain is an interpretive frame for the stories."
+  },
+  {
+    "id": "q215",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What is the social world of Judges like according to the lecture?",
+    "options": [
+      "A time of regional competition as tribes vie for dominance",
+      "A period of imperial peace",
+      "An era of Persian administration",
+      "A scribal academy"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture describes intertribal conflict after settlement."
+  },
+  {
+    "id": "q216",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "Why are Eli and Samuel mentioned in the monarchy lecture's transition to kingship?",
+    "options": [
+      "Their sons show failed continuity in leadership",
+      "They destroy Jerusalem",
+      "They write Proverbs",
+      "They conquer Assyria"
+    ],
+    "answerIndex": 0,
+    "explanation": "The corruption or inadequacy of the judges' sons intensifies the desire for a king."
+  },
+  {
+    "id": "q217",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What kind of leader is a judge most often in these narratives?",
+    "options": [
+      "A crisis deliverer rather than a stable dynastic ruler",
+      "A hereditary monarch",
+      "A Persian governor",
+      "A temple high priest"
+    ],
+    "answerIndex": 0,
+    "explanation": "Judges are episodic deliverers, not enduring dynastic kings."
+  },
+  {
+    "id": "q218",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "Which line best captures the lecture's treatment of monarchy after Judges?",
+    "options": [
+      "Monarchy may answer some needs, but it also introduces new dangers",
+      "Monarchy fixes everything permanently",
+      "Monarchy is never considered seriously",
+      "Monarchy eliminates covenant concerns"
+    ],
+    "answerIndex": 0,
+    "explanation": "That is the essence of the lecture's ambiguity."
+  },
+  {
+    "id": "q219",
+    "category": "Judges",
+    "difficulty": "Scholar",
+    "prompt": "What major transition does Judges represent in the grand narrative plan?",
+    "options": [
+      "From conquest to disorder before monarchy",
+      "From exile to return",
+      "From wisdom to prophecy",
+      "From empire to apocalypse"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture places Judges between conquest and the emergence of monarchy."
+  },
+  {
+    "id": "q220",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What immediate reason do the people give for wanting a king in 1 Samuel 8:20?",
+    "options": [
+      "A king will fight our battles",
+      "A king will write the law",
+      "A king will end prophecy",
+      "A king will build Babylon"
+    ],
+    "answerIndex": 0,
+    "explanation": "The people explicitly say they want a king to fight their battles."
+  },
+  {
+    "id": "q221",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "Which of the following is NOT on Samuel's warning list about what a king will take?",
+    "options": [
+      "Your sons",
+      "Your daughters",
+      "Your fields and vineyards",
+      "Your covenant with Abraham"
+    ],
+    "answerIndex": 3,
+    "explanation": "Samuel's warning list concerns people, labor, land, flocks, and property, not the Abrahamic covenant."
+  },
+  {
+    "id": "q222",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "How does the lecture describe Saul's physical presentation in his positive early portrayal?",
+    "options": [
+      "Tall and strong, fitting expected royal ideals",
+      "Elderly and weak",
+      "A child poet",
+      "A temple scribe"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture notes Saul's imposing stature as part of his early positive portrayal."
+  },
+  {
+    "id": "q223",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What does Saul's victory over enemies initially suggest?",
+    "options": [
+      "That kingship might solve Israel's military problems",
+      "That monarchy is irrelevant",
+      "That wisdom has ended",
+      "That the exile has begun"
+    ],
+    "answerIndex": 0,
+    "explanation": "His military success is part of the attraction of kingship."
+  },
+  {
+    "id": "q224",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What tension appears in Samuel's presentation of Saul?",
+    "options": [
+      "God gives a king, yet the request itself is sinful",
+      "Saul is never chosen by God",
+      "Saul is from Babylon",
+      "Samuel is secretly a king"
+    ],
+    "answerIndex": 0,
+    "explanation": "This tension is central to the ambiguity of monarchy."
+  },
+  {
+    "id": "q225",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "Why does the lecture compare 1 Samuel 8 with Deuteronomy 17?",
+    "options": [
+      "To show kingship in Israel is supposed to be limited by Torah",
+      "To prove there should never be any law",
+      "To merge monarchy and prophecy",
+      "To identify Cyrus"
+    ],
+    "answerIndex": 0,
+    "explanation": "Deut. 17 frames a lawful but limited kingship."
+  },
+  {
+    "id": "q226",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "According to the lecture, what broader narrative issue stands behind the desire for monarchy?",
+    "options": [
+      "The failure of previous leaders to deal permanently with crisis",
+      "The abundance of wealth",
+      "The completion of exile",
+      "The disappearance of foreign enemies"
+    ],
+    "answerIndex": 0,
+    "explanation": "The people seek continuity and security after failed judges."
+  },
+  {
+    "id": "q227",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "How does the lecture characterize the monarchy as a political development?",
+    "options": [
+      "A response to immediate internal and external needs that often involves violence",
+      "A purely abstract theological idea",
+      "An entirely peaceful temple reform",
+      "An event in the Persian period"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture explicitly notes monarchy's practical and often violent origins."
+  },
+  {
+    "id": "q228",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture say the collapse of empires around 1200\u20131100 BCE created?",
+    "options": [
+      "A political vacuum in Canaan",
+      "The Babylonian exile",
+      "The Psalter",
+      "The division into Israel and Judah"
+    ],
+    "answerIndex": 0,
+    "explanation": "The retreat of older empires left a vacuum into which new polities emerged."
+  },
+  {
+    "id": "q229",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What agricultural adaptations mentioned in the lecture are tied to pressures toward centralized rule?",
+    "options": [
+      "Terrace farming and water systems",
+      "Shipbuilding and coinage",
+      "Paper-making and libraries",
+      "Olive presses only"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture mentions terrace farming, cisterns, and water tunnels."
+  },
+  {
+    "id": "q230",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture mean by 'charismatic monarchy' in Saul's case?",
+    "options": [
+      "His kingship is tied to personal military charisma and divine choice",
+      "He founded a permanent dynasty immediately",
+      "He only ruled through written law",
+      "He was a Persian-style bureaucrat"
+    ],
+    "answerIndex": 0,
+    "explanation": "Saul's kingship is presented as charismatic before Davidic dynasty emerges."
+  },
+  {
+    "id": "q231",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture mean by 'dynastic monarchy' with David and Solomon?",
+    "options": [
+      "Rule passes through a royal house",
+      "The judges continue as before",
+      "Prophets stop speaking",
+      "Wisdom replaces law"
+    ],
+    "answerIndex": 0,
+    "explanation": "David and Solomon represent a more stable dynastic stage."
+  },
+  {
+    "id": "q232",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "Why does the lecture call Israel's request for a king a desire to be 'like other nations'?",
+    "options": [
+      "The text says they wanted the same political structure as surrounding peoples",
+      "They wanted to worship foreign gods openly",
+      "They wanted to abandon the land",
+      "They wanted to join Assyria"
+    ],
+    "answerIndex": 0,
+    "explanation": "1 Samuel explicitly links the request to the desire to be like the nations."
+  },
+  {
+    "id": "q233",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What does Samuel say the people have rejected when they ask for a king?",
+    "options": [
+      "Yahweh from being king over them",
+      "The ark only",
+      "Moses' authorship",
+      "The tribe of Judah"
+    ],
+    "answerIndex": 0,
+    "explanation": "That is Samuel's basic theological diagnosis in 1 Samuel 8."
+  },
+  {
+    "id": "q234",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "According to the lecture, why might monarchy seem better than periodic judges?",
+    "options": [
+      "It offers continuity beyond the life of a single deliverer",
+      "It ends covenant obligations",
+      "It removes military conflict forever",
+      "It abolishes tribes"
+    ],
+    "answerIndex": 0,
+    "explanation": "Continuity is one of the reasons the people might prefer monarchy."
+  },
+  {
+    "id": "q235",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What role do kinship and common heritage play in the lecture's account of state formation?",
+    "options": [
+      "They help tribes imagine themselves as one people",
+      "They eliminate religion",
+      "They prove there were no judges",
+      "They make prophecy unnecessary"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture notes that shared ancestry stories support national cohesion."
+  },
+  {
+    "id": "q236",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What warning does the lecture draw from Abimelech when thinking about monarchy more broadly?",
+    "options": [
+      "Power-seeking rulers can exploit monarchy for selfish ends",
+      "All monarchy is identical with divine rule",
+      "Only prophets seek power",
+      "Kingship cannot involve violence"
+    ],
+    "answerIndex": 0,
+    "explanation": "Abimelech is a cautionary example for monarchy."
+  },
+  {
+    "id": "q237",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What is one positive thing the lecture still says about Saul's early kingship?",
+    "options": [
+      "He delivers the people in war",
+      "He writes the Psalter",
+      "He rebuilds the temple",
+      "He ends social injustice"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture includes his military successes in the early positive portrayal."
+  },
+  {
+    "id": "q238",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "Why is the phrase 'Do you see the one whom the LORD has chosen?' important for Saul?",
+    "options": [
+      "It publicly affirms divine choice in his selection",
+      "It rejects monarchy",
+      "It appoints David instead",
+      "It belongs to Jeremiah 7"
+    ],
+    "answerIndex": 0,
+    "explanation": "The public lot scene reinforces Saul's legitimacy."
+  },
+  {
+    "id": "q239",
+    "category": "Monarchy",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture say monarchy cannot finally solve by itself?",
+    "options": [
+      "Israel's deeper sin problem",
+      "The existence of poetry",
+      "The need for prophets",
+      "The memory of Abraham"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture asks who can permanently protect Israel from its own sins and the sins of leaders."
+  },
+  {
+    "id": "q240",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "Why is 2 Samuel 7 so important in the course?",
+    "options": [
+      "It establishes royal covenant theology for David's house",
+      "It ends prophecy",
+      "It explains the conquest",
+      "It begins the exile"
+    ],
+    "answerIndex": 0,
+    "explanation": "The review sheet singles out 2 Samuel 7 for study because it is foundational."
+  },
+  {
+    "id": "q241",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "What does God say David's offspring will build in 2 Samuel 7?",
+    "options": [
+      "A house for God's name",
+      "A second exodus",
+      "A foreign empire",
+      "A wisdom school"
+    ],
+    "answerIndex": 0,
+    "explanation": "David's offspring is to build the temple, a house for God's name."
+  },
+  {
+    "id": "q242",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "How does the lecture interpret 'house' in 2 Samuel 7?",
+    "options": [
+      "As both a royal dynasty and, through the son, a temple-building line",
+      "As a private farmhouse",
+      "As a metaphor for exile only",
+      "As a lament psalm"
+    ],
+    "answerIndex": 0,
+    "explanation": "The word 'house' plays on dynasty and temple context."
+  },
+  {
+    "id": "q243",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "Why does the lecture mention Psalm 2 alongside 2 Samuel 7 and Psalm 89?",
+    "options": [
+      "It uses father-son royal language at coronation",
+      "It denies kingship",
+      "It condemns Zion",
+      "It belongs to Joshua"
+    ],
+    "answerIndex": 0,
+    "explanation": "Psalm 2 contributes to royal sonship language."
+  },
+  {
+    "id": "q244",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture insist about father-son language for the king?",
+    "options": [
+      "It should not be taken as making the king divine",
+      "It proves polytheism",
+      "It belongs only to Persia",
+      "It means the king is a prophet"
+    ],
+    "answerIndex": 0,
+    "explanation": "The language is kinship-based and royal, not a divinity claim."
+  },
+  {
+    "id": "q245",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "How does the lecture connect the covenant with Jerusalem's temple?",
+    "options": [
+      "God's choice of Zion and temple presence reinforces royal ideology",
+      "Temple and covenant are unrelated",
+      "The temple is in Samaria",
+      "The covenant abolishes Zion"
+    ],
+    "answerIndex": 0,
+    "explanation": "The covenant is linked to God's special choice of Zion."
+  },
+  {
+    "id": "q246",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "Which later Christian text does the lecture mention in relation to Davidic fulfillment?",
+    "options": [
+      "Matthew 1",
+      "Judges 9",
+      "Ecclesiastes 1",
+      "Deuteronomy 18"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture notes Matthew's appeal to Jesus as son of David."
+  },
+  {
+    "id": "q247",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "What unrealistic ideal in royal theology helps fuel later messianic hope after 586?",
+    "options": [
+      "The exalted vision of the Davidic king and everlasting dynasty",
+      "A complete conquest under Joshua",
+      "The destruction of Zion",
+      "The end of all suffering"
+    ],
+    "answerIndex": 0,
+    "explanation": "The gap between ideal royal theology and history intensifies future hope."
+  },
+  {
+    "id": "q248",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "How does the lecture describe the relation between Yahweh's rule and David's rule in Psalm 89?",
+    "options": [
+      "David's kingship on earth mirrors Yahweh's kingship in heaven",
+      "David replaces Yahweh",
+      "Yahweh becomes a human king",
+      "There is no relation"
+    ],
+    "answerIndex": 0,
+    "explanation": "Psalm 89 draws an analogy between heavenly and earthly kingship."
+  },
+  {
+    "id": "q249",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture say happened to Davidic hope after the monarchy ended historically?",
+    "options": [
+      "It shifted from present dynasty to future messianic expectation",
+      "It disappeared immediately",
+      "It moved to Assyria",
+      "It became family wisdom"
+    ],
+    "answerIndex": 0,
+    "explanation": "The fall of the dynasty transformed the covenant into future hope."
+  },
+  {
+    "id": "q250",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "Which event challenged a simplistic inviolability-of-Zion view?",
+    "options": [
+      "The fall of Jerusalem in 586 BCE",
+      "The crossing of the Jordan",
+      "The reign of Saul",
+      "The writing of Proverbs"
+    ],
+    "answerIndex": 0,
+    "explanation": "586 BCE forced a rethinking of how the covenant and Zion promises should be understood."
+  },
+  {
+    "id": "q251",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "Why do the lectures connect Zion theology and royal theology so closely?",
+    "options": [
+      "Because God's chosen city and God's chosen dynasty become intertwined",
+      "Because Zion is in the north",
+      "Because David was a judge",
+      "Because Zion is a wisdom term"
+    ],
+    "answerIndex": 0,
+    "explanation": "Royal and Zion theology mutually reinforce each other."
+  },
+  {
+    "id": "q252",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "Which phrase best summarizes the covenant's duration in the lectures?",
+    "options": [
+      "An eternal dynasty",
+      "A temporary tribal office",
+      "A one-generation reign",
+      "A seasonal kingship"
+    ],
+    "answerIndex": 0,
+    "explanation": "The covenant is repeatedly described as eternal."
+  },
+  {
+    "id": "q253",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture present as one confirmation of Zion's protected status before 586?",
+    "options": [
+      "The failed Assyrian siege in 701 BCE",
+      "The rise of Cyrus",
+      "The fall of Samaria",
+      "The death of Saul"
+    ],
+    "answerIndex": 0,
+    "explanation": "That event seemed to confirm God's defense of Jerusalem."
+  },
+  {
+    "id": "q254",
+    "category": "Davidic Covenant",
+    "difficulty": "Scholar",
+    "prompt": "What larger shift in Israel's relationship to God does one scholar suggest royal language may reflect?",
+    "options": [
+      "A move from Israel as a whole being called God's son to the king serving as key intermediary",
+      "A shift from wisdom to lament",
+      "A move from monotheism to polytheism",
+      "A rejection of covenant"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture mentions this scholarly interpretation of royal theology."
+  },
+  {
+    "id": "q255",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Why do the lectures say prophetic books have no true ANE equivalent even though prophecy existed there?",
+    "options": [
+      "ANE texts lack the same literary mixture of oracles with biographical and autobiographical material",
+      "ANE had no prophets at all",
+      "ANE had no writing",
+      "ANE only had wisdom"
+    ],
+    "answerIndex": 0,
+    "explanation": "That specific combination marks biblical prophetic books as distinctive."
+  },
+  {
+    "id": "q256",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture encourage you to do when reading gathered oracle collections like Amos 7\u20138 or Jeremiah 21\u201323?",
+    "options": [
+      "Identify individual units and think about why they stand together literarily",
+      "Assume all chapters are single uninterrupted speeches",
+      "Ignore historical context",
+      "Treat them only as poetry"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture explicitly tells you to identify units and literary context."
+  },
+  {
+    "id": "q257",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture say editors may have done to prophetic oracles over time?",
+    "options": [
+      "Updated and reapplied them to new situations",
+      "Destroyed them",
+      "Turned them into psalms",
+      "Removed all history"
+    ],
+    "answerIndex": 0,
+    "explanation": "The development of prophetic books could include later adaptation and updating."
+  },
+  {
+    "id": "q258",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Which combination best matches the three periods of literary prophets mentioned in class?",
+    "options": [
+      "Assyrian-era, Babylonian-era, and Persian-era prophets",
+      "Patriarchal, exodus, and monarchy",
+      "Greek, Roman, Byzantine",
+      "Judges, kings, and psalms"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture explicitly gives these three imperial periods."
+  },
+  {
+    "id": "q259",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What is monolatry?",
+    "options": [
+      "Worship of one God without necessarily denying others exist",
+      "Belief that no gods exist",
+      "Belief that many gods should all be worshiped equally",
+      "Strict denial of any other gods"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture contrasts monolatry with monotheism."
+  },
+  {
+    "id": "q260",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What is monotheism according to the lecture?",
+    "options": [
+      "Worship of one God while denying the reality of other gods",
+      "Worship of one god among many",
+      "Worship of a king as god",
+      "A literary genre"
+    ],
+    "answerIndex": 0,
+    "explanation": "That is the lecture's definition of monotheism."
+  },
+  {
+    "id": "q261",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Which prophet is paired with social critique just before Assyrian domination of Israel?",
+    "options": [
+      "Amos",
+      "David",
+      "Joshua",
+      "Solomon"
+    ],
+    "answerIndex": 0,
+    "explanation": "Amos criticizes socioeconomic and religious failings before Israel's fall."
+  },
+  {
+    "id": "q262",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Which prophet is paired with the marriage metaphor for Israel's unfaithfulness?",
+    "options": [
+      "Hosea",
+      "Isaiah",
+      "Nathan",
+      "Job"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture highlights Hosea's marriage metaphor as symbolic prophecy."
+  },
+  {
+    "id": "q263",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What does divine exclusivity mean in the prophetic themes list?",
+    "options": [
+      "Yahweh alone is truly God and demands exclusive loyalty",
+      "Israel may worship many gods",
+      "Kings replace God",
+      "Only prophets are saved"
+    ],
+    "answerIndex": 0,
+    "explanation": "Divine exclusivity is the prophets' insistence on Yahweh alone."
+  },
+  {
+    "id": "q264",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What kind of failings do the prophets repeatedly attack besides idolatry?",
+    "options": [
+      "Social injustice and ritual/ethical failure",
+      "Only poor farming technique",
+      "Only military weakness",
+      "Only poetic style"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture includes social, ritual, and ethical failings among major themes."
+  },
+  {
+    "id": "q265",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Which phrase best describes many prophetic books as literary objects?",
+    "options": [
+      "Anthologies of diverse materials centered on a prophetic figure",
+      "Royal annals only",
+      "Wisdom manuals only",
+      "Chronological diaries only"
+    ],
+    "answerIndex": 0,
+    "explanation": "That is how the lecture characterizes prophetic books."
+  },
+  {
+    "id": "q266",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What role might disciples have played in the formation of prophetic books?",
+    "options": [
+      "They may have preserved, arranged, and expanded prophetic teachings",
+      "They never appear in any prophetic context",
+      "They replaced Yahweh",
+      "They wrote kingship laws only"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture suggests followers and editors played a role in shaping these books."
+  },
+  {
+    "id": "q267",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Why are prophets important in the course's account of empire?",
+    "options": [
+      "They interpret political domination theologically",
+      "They ignore history completely",
+      "They support every empire equally",
+      "They replace the covenant with wisdom"
+    ],
+    "answerIndex": 0,
+    "explanation": "The prophets ask why empires dominate and what God is doing through that history."
+  },
+  {
+    "id": "q268",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture say Israel and Judah had to evaluate under imperial pressure?",
+    "options": [
+      "Their relationship with God and their behavior",
+      "Only military technology",
+      "Only dietary customs",
+      "Only scribal handwriting"
+    ],
+    "answerIndex": 0,
+    "explanation": "Empire prompted moral and theological self-examination."
+  },
+  {
+    "id": "q269",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "How do prophetic books differ from straightforward historical narrative?",
+    "options": [
+      "They combine speeches, life material, and editorial arrangement for theological purposes",
+      "They contain no historical references at all",
+      "They are law codes only",
+      "They avoid symbolism"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture stresses their composite literary character."
+  },
+  {
+    "id": "q270",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What is one reason Deuteronomy 18 matters for the prophecy lectures?",
+    "options": [
+      "It distinguishes legitimate prophecy from forbidden divination",
+      "It founds the Davidic covenant",
+      "It ends kingship",
+      "It describes Zion"
+    ],
+    "answerIndex": 0,
+    "explanation": "Deut. 18 is central to the course's treatment of prophecy versus divination."
+  },
+  {
+    "id": "q271",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Why is the phrase 'book of Isaiah (how many parts)' on the review sheet?",
+    "options": [
+      "Because students need to know Isaiah is commonly divided into three major sections",
+      "Because Isaiah only has one chapter",
+      "Because the number is unknown and irrelevant",
+      "Because it proves no editing occurred"
+    ],
+    "answerIndex": 0,
+    "explanation": "That issue is a major lecture point."
+  },
+  {
+    "id": "q272",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What function do oracles against foreign nations serve in prophetic books?",
+    "options": [
+      "They show Yahweh's judgment is not limited to Israel alone",
+      "They cancel Israel's covenant",
+      "They deny monotheism",
+      "They turn prophets into kings"
+    ],
+    "answerIndex": 0,
+    "explanation": "The prophets judge both Israel and the nations."
+  },
+  {
+    "id": "q273",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "What is one thing prophetic books are not, according to the lecture?",
+    "options": [
+      "Simple transcripts of a prophet's life in exact order",
+      "Collections of speeches shaped over time",
+      "Texts with both historical and literary dimensions",
+      "Works concerned with theology"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture warns against reading them as simple chronological transcripts."
+  },
+  {
+    "id": "q274",
+    "category": "Prophecy",
+    "difficulty": "Scholar",
+    "prompt": "Why does the lecture connect prophecy and monarchy?",
+    "options": [
+      "Prophets speak into the life of kings, kingdoms, covenant, and empire",
+      "Prophets have nothing to do with politics",
+      "Monarchy replaced prophets",
+      "Prophets only discuss wisdom"
+    ],
+    "answerIndex": 0,
+    "explanation": "The review sheet itself labels a section 'Prophecy and the Monarchy'."
+  },
+  {
+    "id": "q275",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Why are Proverbs, Job, and Ecclesiastes placed in the Ketuvim?",
+    "options": [
+      "They belong to the Writings section of the Hebrew Bible",
+      "They are Major Prophets",
+      "They are Former Prophets",
+      "They are all Torah books"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture identifies these books as wisdom texts in the Ketuvim."
+  },
+  {
+    "id": "q276",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Which of the following books is NOT one of the three main wisdom books listed in the lecture?",
+    "options": [
+      "Proverbs",
+      "Job",
+      "Ecclesiastes",
+      "Judges"
+    ],
+    "answerIndex": 3,
+    "explanation": "Judges is not one of the main wisdom books."
+  },
+  {
+    "id": "q277",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture mean when it says wisdom is based on observation?",
+    "options": [
+      "Wisdom learns from patterns in creation and ordinary life",
+      "Wisdom rejects experience",
+      "Wisdom depends only on kings",
+      "Wisdom is merely divination"
+    ],
+    "answerIndex": 0,
+    "explanation": "Observation and experience are central to practical wisdom."
+  },
+  {
+    "id": "q278",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Why does the lecture mention Proverbs 24's lazy field example?",
+    "options": [
+      "To show how wisdom draws lessons from ordinary observation",
+      "To explain conquest",
+      "To introduce prophecy",
+      "To defend kingship"
+    ],
+    "answerIndex": 0,
+    "explanation": "That proverb exemplifies practical instruction from observed reality."
+  },
+  {
+    "id": "q279",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What kind of questions do Job and Ecclesiastes ask according to the lecture?",
+    "options": [
+      "Abstract reflections on human existence and life's difficulties",
+      "Only military strategy",
+      "Only temple ritual",
+      "Only genealogical details"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture frames them as probing significant life questions."
+  },
+  {
+    "id": "q280",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Why is Job 28 important on the review sheet?",
+    "options": [
+      "It asks where wisdom can be found and who truly knows it",
+      "It promises a Davidic king",
+      "It warns against Assyria",
+      "It narrates Jericho's fall"
+    ],
+    "answerIndex": 0,
+    "explanation": "Job 28 is the classic search-for-wisdom poem."
+  },
+  {
+    "id": "q281",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What is Woman Wisdom doing in Proverbs 1\u20139?",
+    "options": [
+      "Calling, instructing, and inviting hearers to choose the wise path",
+      "Destroying Jerusalem",
+      "Demanding a king",
+      "Serving Assyria"
+    ],
+    "answerIndex": 0,
+    "explanation": "Proverbs 1\u20139 presents Wisdom as an active teacher and inviter."
+  },
+  {
+    "id": "q282",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What opposing character stands against Woman Wisdom in Proverbs 1\u20139?",
+    "options": [
+      "Folly",
+      "Samuel",
+      "Nathan",
+      "Cyrus"
+    ],
+    "answerIndex": 0,
+    "explanation": "Proverbs 1\u20139 stages a contrast between Wisdom and Folly."
+  },
+  {
+    "id": "q283",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What is the purpose of the personification of Wisdom in Proverbs?",
+    "options": [
+      "To dramatize wisdom as a compelling way of life",
+      "To identify Wisdom as a foreign empire",
+      "To replace God with a goddess",
+      "To deny creation"
+    ],
+    "answerIndex": 0,
+    "explanation": "The personification makes wisdom vivid and persuasive."
+  },
+  {
+    "id": "q284",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture mean by 'orthodox wisdom'?",
+    "options": [
+      "Traditional confidence that righteous living generally leads to good outcomes",
+      "Denial of any moral order",
+      "Royal ideology only",
+      "Assyrian theology"
+    ],
+    "answerIndex": 0,
+    "explanation": "Orthodox wisdom fits much of Proverbs' outlook."
+  },
+  {
+    "id": "q285",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture mean by 'speculative' or 'negative' wisdom?",
+    "options": [
+      "Texts like Job and Ecclesiastes questioning easy answers about reward and meaning",
+      "Temple law manuals",
+      "Conquest stories",
+      "Royal psalms"
+    ],
+    "answerIndex": 0,
+    "explanation": "The review sheet explicitly contrasts these forms of wisdom."
+  },
+  {
+    "id": "q286",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "How does Job challenge simplistic reward-and-punishment thinking?",
+    "options": [
+      "By portraying a righteous sufferer whose pain cannot be explained by simple retribution",
+      "By proving the wicked always prosper",
+      "By abolishing God",
+      "By rewarding Job immediately"
+    ],
+    "answerIndex": 0,
+    "explanation": "Job complicates easy retribution theology."
+  },
+  {
+    "id": "q287",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "How does Ecclesiastes challenge simplistic wisdom?",
+    "options": [
+      "By emphasizing the vanity and elusiveness of human gain under the sun",
+      "By supporting monarchy without question",
+      "By denying that humans think",
+      "By rewriting Deuteronomy"
+    ],
+    "answerIndex": 0,
+    "explanation": "Ecclesiastes questions human mastery and predictable gain."
+  },
+  {
+    "id": "q288",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What role does creation play in God's answer to Job?",
+    "options": [
+      "It demonstrates the vast world beyond Job's control or comprehension",
+      "It proves Job is guilty",
+      "It destroys wisdom",
+      "It establishes kingship"
+    ],
+    "answerIndex": 0,
+    "explanation": "The whirlwind speeches point Job to creation's complexity."
+  },
+  {
+    "id": "q289",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Why does the lecture mention scribes in relation to wisdom?",
+    "options": [
+      "Wisdom texts were preserved and shaped within scribal traditions",
+      "Scribes replaced prophets as kings",
+      "Scribes conquered Canaan",
+      "Scribes abolished law"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture says wisdom likely belonged to scribal education and preservation."
+  },
+  {
+    "id": "q290",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture suggest about new proverbs and old ones?",
+    "options": [
+      "Scribes could adapt formulas and create new sayings from older patterns",
+      "Every proverb had to be entirely original",
+      "Proverbs could never be edited",
+      "Only kings wrote proverbs"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture gives modern examples of proverb formulas being adapted."
+  },
+  {
+    "id": "q291",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Which statement best reflects the lecture's treatment of 'sacred' and 'secular' wisdom?",
+    "options": [
+      "Wisdom is the closest thing to secular, yet still rooted in the ordered world of God",
+      "Wisdom is atheistic",
+      "Wisdom has no theology at all",
+      "Wisdom denies creation"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lecture says wisdom lacks Israel's national-historical focus but is not godless."
+  },
+  {
+    "id": "q292",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "Why is form criticism useful for studying the Psalms?",
+    "options": [
+      "It helps identify the type and setting of a psalm",
+      "It determines which empire wrote it",
+      "It proves David wrote every psalm",
+      "It turns psalms into proverbs"
+    ],
+    "answerIndex": 0,
+    "explanation": "Form criticism classifies psalms by genre and function."
+  },
+  {
+    "id": "q293",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "What is one reason David remains important for interpreting the Psalms?",
+    "options": [
+      "Many psalms are associated with him and royal theology shapes the Psalter",
+      "He destroyed Samaria",
+      "He wrote Job",
+      "He ends prophecy"
+    ],
+    "answerIndex": 0,
+    "explanation": "The lectures treat Davidic association as important in the Psalms."
+  },
+  {
+    "id": "q294",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "What does a lament psalm usually do with suffering?",
+    "options": [
+      "It voices suffering directly before God rather than hiding it",
+      "It ignores suffering",
+      "It celebrates conquest only",
+      "It rejects prayer"
+    ],
+    "answerIndex": 0,
+    "explanation": "Laments bring distress, complaint, and petition to God."
+  },
+  {
+    "id": "q295",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "What does the phrase 'collections in the Psalter' suggest?",
+    "options": [
+      "The Psalter is arranged in meaningful groupings, not simply at random",
+      "The Psalter has only one author",
+      "The Psalter is a legal code",
+      "The Psalter rejects editing"
+    ],
+    "answerIndex": 0,
+    "explanation": "Collections imply editorial shaping in the Psalter."
+  },
+  {
+    "id": "q296",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "How would you define Hebrew poetic parallelism for a quiz answer?",
+    "options": [
+      "A relationship between lines where the second echoes, intensifies, or contrasts with the first",
+      "A rhyme scheme identical to English sonnets",
+      "A royal law code",
+      "A chronological list of kings"
+    ],
+    "answerIndex": 0,
+    "explanation": "That is the basic idea of parallelism taught in the Psalms lecture."
+  },
+  {
+    "id": "q297",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "What kind of psalm would be most useful for expressing grief over disaster?",
+    "options": [
+      "A lament psalm",
+      "A victory psalm only",
+      "A genealogy psalm",
+      "A coronation speech"
+    ],
+    "answerIndex": 0,
+    "explanation": "Lament psalms are designed for distress and petition."
+  },
+  {
+    "id": "q298",
+    "category": "Psalms",
+    "difficulty": "Scholar",
+    "prompt": "What does the lecture likely mean by the 'direction' of the Psalms?",
+    "options": [
+      "The book has an editorial movement or shape that matters for interpretation",
+      "The psalms should be read backward",
+      "Only directions for pilgrims matter",
+      "The Psalter has no order"
+    ],
+    "answerIndex": 0,
+    "explanation": "The phrase points to overall shaping, not random order."
+  },
+  {
+    "id": "q299",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Which review-sheet issue best connects Proverbs, Job, and Ecclesiastes to the essay on reward and punishment?",
+    "options": [
+      "These books complicate or test simple retribution theology",
+      "They are unrelated to reward and punishment",
+      "They only discuss kingship",
+      "They replace the covenant"
+    ],
+    "answerIndex": 0,
+    "explanation": "The essay prompt explicitly asks you to include wisdom texts in discussing reward and punishment."
+  },
+  {
+    "id": "q300",
+    "category": "Wisdom",
+    "difficulty": "Scholar",
+    "prompt": "Why is Job such an important corrective to simplistic wisdom?",
+    "options": [
+      "Because the righteous can suffer without obvious moral cause",
+      "Because Job becomes king",
+      "Because Job destroys Jerusalem",
+      "Because Job writes the law"
+    ],
+    "answerIndex": 0,
+    "explanation": "Job undercuts easy equations of suffering with guilt."
+  }
+]

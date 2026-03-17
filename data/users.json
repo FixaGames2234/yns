@@ -1,0 +1,90 @@
+[
+  {
+    "id": "u1",
+    "email": "admin@quizarena.local",
+    "name": "Archivist Admin",
+    "passwordHash": "$2a$10$Cs6GboSQ5q0/rsPjn1c6QOCg8TrbkuSAu.lagdmasJZpujkO0RtkW",
+    "guest": false,
+    "admin": true,
+    "xp": 100,
+    "rank": "Scribe",
+    "avatar": "sigil-1",
+    "badges": [
+      "Psalms Scholar",
+      "Kings Watch"
+    ],
+    "stats": {
+      "wins": 0,
+      "losses": 0,
+      "streak": 0,
+      "soloBest": 6,
+      "matches": 3
+    }
+  },
+  {
+    "id": "u2",
+    "email": "demo@quizarena.local",
+    "name": "Demo Scribe",
+    "passwordHash": "$2a$10$und4IWBmJoF4izWdt./3ResB/e3FzN.65M7RVYZ5qkYjXaQR93IAm",
+    "guest": false,
+    "admin": false,
+    "xp": 150,
+    "rank": "Elder",
+    "avatar": "sigil-2",
+    "badges": [
+      "Psalms Scholar",
+      "Kings Watch"
+    ],
+    "stats": {
+      "wins": 1,
+      "losses": 0,
+      "streak": 1,
+      "soloBest": 7,
+      "matches": 4
+    }
+  },
+  {
+    "id": "u3",
+    "email": "rival@quizarena.local",
+    "name": "Rival Prophet",
+    "passwordHash": "$2a$10$W1I6kvdjkPFSnj/IuqQ2ZOzIlmoT2KqACDRfEiGDKgT8.4/NqBJpe",
+    "guest": false,
+    "admin": false,
+    "xp": 200,
+    "rank": "Prophet",
+    "avatar": "sigil-3",
+    "badges": [
+      "Psalms Scholar",
+      "Kings Watch"
+    ],
+    "stats": {
+      "wins": 2,
+      "losses": 0,
+      "streak": 2,
+      "soloBest": 8,
+      "matches": 5
+    }
+  },
+  {
+    "id": "u4",
+    "email": "teacher@quizarena.local",
+    "name": "Class Elder",
+    "passwordHash": "$2a$10$MKMu.EzGAwoXD.6HL9Gvy.8WyAmzPZQ8HtA7vz7dPZV92vUP4bDy.",
+    "guest": false,
+    "admin": false,
+    "xp": 250,
+    "rank": "Chronicler",
+    "avatar": "sigil-4",
+    "badges": [
+      "Psalms Scholar",
+      "Kings Watch"
+    ],
+    "stats": {
+      "wins": 3,
+      "losses": 0,
+      "streak": 3,
+      "soloBest": 9,
+      "matches": 6
+    }
+  }
+]

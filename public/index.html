@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz Arena V13 Premium</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="particles"></div>
+  <div id="veil" class="veil show">
+    <div class="glass-loader">
+      <div class="rose"></div>
+      <h1>Scriptorium Arena</h1>
+      <p>Lighting candles and opening the manuscripts…</p>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="seal">✠</div>
+      <div>
+        <div class="eyebrow">Biblical Literature</div>
+        <h1>Scriptorium Arena</h1>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="ghost" id="soundBtn">♪ Sound</button>
+      <button class="ghost" id="motionBtn">Reduced Motion</button>
+      <button class="ghost" id="logoutBtn" hidden>Log Out</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="landing" class="screen active">
+      <div class="hero manuscript">
+        <div class="hero-copy">
+          <div class="eyebrow">Premium Edition</div>
+          <h2>Enter a living cathedral of quizzes, duels, dust, and parchment.</h2>
+          <p>Study solo, duel friends, or gather a chamber of scholars in a medieval biblical-literature arena.</p>
+          <div class="hero-actions">
+            <button id="showLogin" class="gold">Enter the Hall</button>
+            <button id="quickGuestBtn" class="ghost">Enter as Guest</button>
+            <button id="showTutorial" class="ghost">First-Time Tour</button>
+          </div>
+          <div class="feature-ribbon">
+            <span>100+ Modes & Modifiers</span><span>Live Chat</span><span>Guests & Accounts</span><span>Daily Challenges</span>
+          </div>
+        </div>
+        <div class="hero-panels">
+          <div class="panel stained">
+            <h3>Daily Challenge</h3>
+            <p>Wisdom Rush — 6 questions, no skips, torchlight timer.</p>
+          </div>
+          <div class="panel stained">
+            <h3>Weekly Boss</h3>
+            <p>Prophets’ Trial — survive escalating rounds with cursed modifiers.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="authPanel" class="auth-grid hidden">
+        <div class="card parchment">
+          <h3>Sign In</h3>
+          <input id="loginEmail" placeholder="Email" />
+          <input id="loginPassword" type="password" placeholder="Password" />
+          <button id="loginBtn" class="gold">Sign In</button>
+        </div>
+        <div class="card parchment">
+          <h3>Create Account</h3>
+          <input id="registerName" placeholder="Display name" />
+          <input id="registerEmail" placeholder="Email" />
+          <input id="registerPassword" type="password" placeholder="Password" />
+          <button id="registerBtn" class="gold">Create Account</button>
+        </div>
+        <div class="card parchment">
+          <h3>Guest Entry</h3>
+          <input id="guestName" placeholder="Guest name" />
+          <button id="guestBtn" class="ghost">Play as Guest</button>
+          <p class="small">Guests can duel and study instantly, then upgrade later.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="hub" class="screen hidden">
+      <div class="hub-grid">
+        <aside class="sidebar parchment">
+          <div class="profile-block">
+            <div class="avatar" id="avatarBadge">✠</div>
+            <div>
+              <div class="eyebrow">Profile</div>
+              <h3 id="profileName">Scholar</h3>
+              <p id="profileMeta">Scribe · 0 XP</p>
+            </div>
+          </div>
+          <nav class="menu">
+            <button data-view="single" class="menu-btn active">Singleplayer</button>
+            <button data-view="multi" class="menu-btn">Multiplayer</button>
+            <button data-view="friends" class="menu-btn">Friends</button>
+            <button data-view="review" class="menu-btn">Review</button>
+            <button data-view="progress" class="menu-btn">Progress</button>
+            <button data-view="settings" class="menu-btn">Settings</button>
+          </nav>
+        </aside>
+        <section class="content manuscript" id="content"></section>
+      </div>
+    </section>
+  </main>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
